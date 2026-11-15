@@ -8,6 +8,7 @@ A public source-document archive maintained by [337.NEWS](https://337.news) for 
 - [Catalog](CATALOG.md) — every collection, grouped by subject and source.
 - [Knowledge indexes](indexes/README.md) — browse by project, person, organization, agency, topic, or infrastructure without duplicating source files.
 - [Documented requests](REQUESTS.md) — requests and productions evidenced in this repository.
+- [Recent reporting reference links](RECENT-REPORTING-REFERENCES.md) — external sources cited for recent 337.NEWS coverage; links only, not archived documents.
 - [Methodology](METHODOLOGY.md) — provenance, redaction, correction, and preservation practices.
 - [Repository structure](REPOSITORY-STRUCTURE.md) — directory roles and naming rules.
 

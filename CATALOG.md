@@ -99,6 +99,7 @@ Browse by subject below or use the [knowledge indexes](indexes/README.md) for cr
 
 ## Public finance
 
+- [Louisiana Legislative Auditor — school district consolidation, statistics, and property insurance, Report 40270005 (Nov. 2026)](state/louisiana-legislative-auditor/40270005/README.md)
 - [City of Sulphur — FY2025 annual financial report](municipal/sulphur/annual-financial-report-fy2025/README.md)
 - [City Court of Lake Charles — Financial Reports](municipal/lake-charles/city-court/README.md)
 - [Beauregard Parish Sheriff — Financial Reports](parish/beauregard-parish/sheriff/README.md)

@@ -99,6 +99,7 @@ Browse by subject below or use the [knowledge indexes](indexes/README.md) for cr
 
 ## Public finance
 
+- [Federal Election Commission — Dustin Granger, 2022 U.S. House filings](federal/fec/dustin-granger-2022-us-house/README.md)
 - [Louisiana Board of Ethics — Dustin Granger campaign finance filings, 2021 State Senate and 2023 State Treasurer](state/louisiana-board-of-ethics/dustin-granger-campaign-finance/README.md)
 - [Louisiana Legislative Auditor — school district consolidation, statistics, and property insurance, Report 40270005 (Nov. 2026)](state/louisiana-legislative-auditor/40270005/README.md)
 - [City of Sulphur — FY2025 annual financial report](municipal/sulphur/annual-financial-report-fy2025/README.md)
@@ -110,6 +111,8 @@ Browse by subject below or use the [knowledge indexes](indexes/README.md) for cr
 
 ## Government / agencies
 
+- [SEC IAPD — Dustin Roth Granger, CRD 4860359](federal/sec/dustin-granger-crd-4860359/README.md)
+- [FINRA BrokerCheck — Dustin Roth Granger, CRD 4860359](other-public-documents/finra/dustin-granger-crd-4860359/README.md)
 - [Jeff Davis 8 — evidence-preservation source inventory](indexes/topics/jeff-davis-8-evidence-preservation.md)
 - [Jefferson Davis Parish Sheriff's Office — November 2026 statement](parish/jefferson-davis-parish/sheriff/jeff-davis-8-2026/README.md)
 

@@ -1,0 +1,41 @@
+﻿campaign,report_id,schedule,raw_row_id,flag,detail
+2021-senate,99480,,,index_metadata_difference,"filed: electronic 2021-11-02, scanned 2021-10-27."
+2021-senate,100026,,,index_metadata_difference,"filed: electronic 2021-11-30, scanned 2021-11-09."
+2023-treasurer,109114,,,office_tbd,PDF cover lists TBD. Assigned through the amendment chain ending in Treasurer report 110201.
+2023-treasurer,110114,,,office_tbd,PDF cover lists TBD. Assigned through the amendment chain ending in Treasurer report 110201.
+2023-treasurer,110201,,,index_metadata_difference,"filed: electronic 2023-03-09, scanned 2023-02-13."
+2023-treasurer,111666,,,index_metadata_difference,"filed: electronic 2023-08-02, scanned 2023-07-17."
+2023-treasurer,115601,,,index_metadata_difference,"election: electronic 2023-11-18, scanned 2023-10-14."
+2023-treasurer,115659,,,index_metadata_difference,"election: electronic 2023-11-18, scanned 2023-10-14."
+2023-treasurer,115941,,,index_metadata_difference,"election: electronic 2023-11-18, scanned 2023-10-14."
+2023-treasurer,116325,,,index_metadata_difference,"election: electronic 2023-11-18, scanned 2023-10-14."
+2023-treasurer,116758,,,index_metadata_difference,"election: electronic 2023-11-18, scanned 2023-10-14."
+2023-treasurer,116850,,,index_metadata_difference,"election: electronic 2023-11-18, scanned 2023-10-14."
+2023-treasurer,116884,,,index_metadata_difference,"election: electronic 2023-11-18, scanned 2023-10-14."
+2023-treasurer,127211,,,index_metadata_difference,"filed: electronic 2025-04-02, scanned 2025-02-18."
+2021-senate,133312,,,index_metadata_difference,"filed: electronic 2026-03-27, scanned 2021-09-08."
+2021-senate,133312,,,index_metadata_difference,"election: electronic 2021-11-13, scanned 2021-10-09."
+2021-senate,133313,,,index_metadata_difference,"filed: electronic 2026-03-27, scanned 2021-11-03."
+2021-senate,133315,,,index_metadata_difference,"filed: electronic 2026-03-27, scanned 2021-12-01."
+2021-senate,133317,,,index_metadata_difference,"filed: electronic 2026-03-27, scanned 2022-01-20."
+2021-senate,133318,,,index_metadata_difference,"filed: electronic 2026-03-27, scanned 2023-02-13."
+2021-senate,133319,,,index_metadata_difference,"filed: electronic 2026-03-27, scanned 2024-02-16."
+2021-senate,133320,,,index_metadata_difference,"filed: electronic 2026-03-27, scanned 2025-02-17."
+2021-senate,133321,,,index_metadata_difference,"filed: electronic 2026-03-27, scanned 2026-02-20."
+2023-treasurer,120386,,,cross_campaign_amendment,Board links this filing to superseding report 120875 under 2021-senate.
+2021-senate,99937,A,,filing_category_difference,"The cover lists the Schedule A total as Radio Advertising. The two Schedule A rows print Television, and the export labels them Ads."
+2023-treasurer,,,,period_gap,No current continuous-period filing covers 2023-12-19 through 2023-12-31.
+2021-senate,133312,B,133312/B/2,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133320,D,133320/D/3,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133312,B,133312/B/3,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133320,D,133320/D/2,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133312,B,133312/B/4,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133320,D,133320/D/4,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133315,B,133315/B/5,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133320,D,133320/D/5,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133315,B,133315/B/6,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,133320,D,133320/D/6,loan_listed_in_multiple_scopes,"Matching name, original date, and principal occur under 2021-senate Schedule B, 2021-senate Schedule D. Linked by related_loan_id."
+2021-senate,99424,A,99424/A/2,special_entry_without_regular_match,Entry retained from a special or election-day report. No matching current regular-report row was found.
+2021-senate,99424,A,99424/A/3,special_entry_without_regular_match,Entry retained from a special or election-day report. No matching current regular-report row was found.
+2021-senate,99937,A,99937/A/2,special_entry_without_regular_match,Entry retained from a special or election-day report. No matching current regular-report row was found.
+2021-senate,99937,A,99937/A/3,special_entry_without_regular_match,Entry retained from a special or election-day report. No matching current regular-report row was found.

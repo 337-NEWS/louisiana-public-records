@@ -1,0 +1,6 @@
+"ItemType","FilerLastName","FilerFirstName","ReportCode","LoanHolderName","LoanHolderAddr1","LoanHolderAddr2","LoanHolderCity","LoanHolderState","LoanHolderZip","LoanDate","LoanAmt","LoanRate","LoanBalance","PaymentDate","PrinciplePaymentAmt","InterestPaymentAmt"
+"LOAN","Granger","Dustin","F102","DUSTIN GRANGER","605 Mill Street","","Lake Charles","LA","70601","6/3/2022","$3,000.00","0.00","$3,000.00","","",""
+"LOAN","Granger","Dustin","F102","DUSTIN GRANGER","605 Mill Street","","Lake Charles","LA","70601","7/14/2022","$1,000.00","0.00","$1,000.00","","",""
+"LOAN","Granger","Dustin","F102","DUSTIN GRANGER","605 Mill Street","","Lake Charles","LA","70601","9/7/2022","$1,000.00","0.00","$1,000.00","","",""
+"LOAN","Granger","Dustin","F102","DUSTIN GRANGER","605 Mill Street","","Lake Charles","LA","70601","9/16/2022","$1,000.00","0.00","$1,000.00","","",""
+"LOAN","Granger","Dustin","F102","DUSTIN GRANGER","605 Mill Street","","Lake Charles","LA","70601","10/21/2022","$1,000.00","0.00","$1,000.00","","",""

@@ -22,7 +22,7 @@ The public-facing site is isolated in `docs/`. **Do not migrate, rename, or copy
 ## Topic-first navigation (October 28, 2026)
 
 - Public visitors start at `/topics/`, then select one of seven featured topic guides or a subject category.
-- The ten pages under `docs/subjects/` list the 82 source collections. Each source collection has an HTML index at `docs/records/<canonical-folder>/index.md` with direct links to its original archived files and a source-notes link.
+- The ten pages under `docs/subjects/` list the source collections. Each source collection has an HTML index at `docs/records/<canonical-folder>/index.md` with direct links to its original archived files and a source-notes link.
 - `/browse/` is a static directory of all collections. It is not a search interface and does not run JavaScript or fetch any records on page load.
 - The catalog and static collection pages are a **published snapshot**, not an automatically updating live mirror. When adding records or editing collection metadata, regenerate the affected documentation pages and update `docs/assets/data/catalog.json` in the same change. The canonical archival source READMEs remain under their existing folders.
 - Just the Docs `search_enabled` is `false`, and the standalone archive browser is no longer linked or loaded. Do not reintroduce expensive client-side search without performance testing.

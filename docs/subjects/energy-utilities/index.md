@@ -10,7 +10,7 @@ description: "Browse Energy & utilities public records by collection."
 
 # Energy & utilities
 
-**46 collections · 156 files**
+**47 collections · 156 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -197,6 +197,10 @@ Select a collection to see its individually downloadable records. Each collectio
 ### [USDA Rural Utilities Service — 1803 Electric loan award]({{ '/records/federal/usda/rural-utilities-service/1803-electric/' | relative_url }})
 
 1 archived file · [Open document list]({{ '/records/federal/usda/rural-utilities-service/1803-electric/' | relative_url }})
+
+### [FERC CP24-494 — Black Bayou Gas Storage]({{ '/records/federal/ferc/cp24-494-black-bayou-gas-storage/' | relative_url }})
+
+0 archived files · [Open document list]({{ '/records/federal/ferc/cp24-494-black-bayou-gas-storage/' | relative_url }})
 
 ---
 

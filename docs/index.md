@@ -20,6 +20,9 @@ A public archive of government correspondence, agency records, regulatory filing
 
 ## Featured document collections
 
+### [Dustin Granger campaign filings]({{ '/records/state/louisiana-board-of-ethics/dustin-granger-campaign-finance/' | relative_url }})
+Louisiana Senate and State Treasurer filings, transaction CSVs and coverage notes. The [federal campaign collection]({{ '/records/federal/fec/dustin-granger-2022-us-house/' | relative_url }}) contains separate U.S. House records.
+
 ### [Governor’s Office — Carbon Capture]({{ '/guides/governor-carbon-capture/' | relative_url }})
 Correspondence and response files concerning carbon capture and related Louisiana projects. Includes direct links to the available production parts.
 
@@ -47,16 +50,16 @@ Public Service Commission proceedings, planning filings and selected MISO transm
 
 - [Solar]({{ '/subjects/solar/' | relative_url }}) — 8 collections
 - [LNG / pipelines and carbon storage]({{ '/subjects/lng-pipelines-carbon-storage/' | relative_url }}) — 4 collections
-- [Energy & utilities]({{ '/subjects/energy-utilities/' | relative_url }}) — 46 collections
-- [Government / agencies]({{ '/subjects/government-agencies/' | relative_url }}) — 6 collections
-- [Public finance]({{ '/subjects/public-finance/' | relative_url }}) — 6 collections
-- [Courts]({{ '/subjects/courts/' | relative_url }}) — 6 collections
+- [Energy & utilities]({{ '/subjects/energy-utilities/' | relative_url }}) — 47 collections
+- [Government / agencies]({{ '/subjects/government-agencies/' | relative_url }}) — 9 collections
+- [Public finance]({{ '/subjects/public-finance/' | relative_url }}) — 9 collections
+- [Courts]({{ '/subjects/courts/' | relative_url }}) — 8 collections
 - [Environmental / coastal]({{ '/subjects/environment-coastal/' | relative_url }}) — 2 collections
-- [Data centers]({{ '/subjects/data-centers/' | relative_url }}) — 1 collection
-- [Housing and homelessness]({{ '/subjects/housing-homelessness/' | relative_url }}) — 2 collections
+- [Data centers]({{ '/subjects/data-centers/' | relative_url }}) — 2 collections
+- [Housing and homelessness]({{ '/subjects/housing-homelessness/' | relative_url }}) — 7 collections
 - [Other archived collections]({{ '/subjects/other-records/' | relative_url }}) — 1 collection
 
-Prefer a complete directory? [View all 82 collections]({{ '/browse/' | relative_url }}).
+Prefer a complete directory? [View all 97 collections]({{ '/browse/' | relative_url }}).
 
 ---
 

@@ -8,7 +8,7 @@ description: "Static, no-JavaScript directory of the Louisiana Public Records Ar
 
 # All document collections
 
-**82 collections · 305 indexed source files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
+**97 collections · 586 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
 
 If you are researching a particular story, [start with the topic guides]({{ '/topics/' | relative_url }}) for curated links and essential context.
 
@@ -16,7 +16,6 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 
 [Solar]({{ '/subjects/solar/' | relative_url }}) · [LNG / pipelines and carbon storage]({{ '/subjects/lng-pipelines-carbon-storage/' | relative_url }}) · [Energy & utilities]({{ '/subjects/energy-utilities/' | relative_url }}) · [Government / agencies]({{ '/subjects/government-agencies/' | relative_url }}) · [Public finance]({{ '/subjects/public-finance/' | relative_url }}) · [Courts]({{ '/subjects/courts/' | relative_url }}) · [Environmental / coastal]({{ '/subjects/environment-coastal/' | relative_url }}) · [Data centers]({{ '/subjects/data-centers/' | relative_url }}) · [Housing and homelessness]({{ '/subjects/housing-homelessness/' | relative_url }}) · [Other archived collections]({{ '/subjects/other-records/' | relative_url }})
 
----
 
 ## Solar
 
@@ -40,8 +39,8 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 
 ## Energy & utilities
 
-- [1803 Electric — 2026 IRP initiation filing]({{ '/records/state/louisiana-public-service-commission/1803-electric-2026-irp-initiation/' | relative_url }}) — 3 files
 - [1803 Electric third-party publications and data prints]({{ '/records/other-public-documents/1803-electric-third-party-publications/' | relative_url }}) — 3 files
+- [1803 Electric — 2026 IRP initiation filing]({{ '/records/state/louisiana-public-service-commission/1803-electric-2026-irp-initiation/' | relative_url }}) — 3 files
 - [Beauregard Electric Cooperative — Public Documents]({{ '/records/other-public-documents/beauregard-electric-cooperative/' | relative_url }}) — 4 files
 - [DOE / PJM emergency order — overview manifest]({{ '/records/federal/doe-pjm-emergency-order-oct-2026/' | relative_url }}) — 1 file
 - [Doe Pjm Emergency Order Oct 2026 / Doe Order 202 26 50]({{ '/records/federal/doe-pjm-emergency-order-oct-2026/doe-order-202-26-50/' | relative_url }}) — 7 files
@@ -50,6 +49,7 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 - [Doe Pjm Emergency Order Oct 2026 / Ratepayer Protection Pledge]({{ '/records/federal/doe-pjm-emergency-order-oct-2026/ratepayer-protection-pledge/' | relative_url }}) — 13 files
 - [DOE SPR — Phillips 66 Lake Charles emergency exchange, October 23, 2026]({{ '/records/federal/doe/strategic-petroleum-reserve/phillips-66-lake-charles-2026-10-23/' | relative_url }}) — 1 file
 - [Entergy Corporation — June 30, 2026 Form 10-Q]({{ '/records/federal/sec/entergy/' | relative_url }}) — 1 file
+- [FERC CP24-494 — Black Bayou Gas Storage]({{ '/records/federal/ferc/cp24-494-black-bayou-gas-storage/' | relative_url }}) — 0 files
 - [FERC EC26-43 — Cottonwood and Entergy Louisiana]({{ '/records/federal/ferc/ec26-43/' | relative_url }}) — 2 files
 - [FERC EL26-70 — MISO large-load show-cause order]({{ '/records/federal/ferc/el26-70/' | relative_url }}) — 1 file
 - [FERC ER26-3650 — MISO reliability requirements]({{ '/records/federal/ferc/er26-3650/' | relative_url }}) — 1 file
@@ -90,9 +90,12 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 
 ## Government / agencies
 
+- [FINRA BrokerCheck — Dustin Roth Granger, CRD 4860359]({{ '/records/other-public-documents/finra/dustin-granger-crd-4860359/' | relative_url }}) — 1 file
+- [Jefferson Davis Parish Sheriff's Office — November 2026 statement]({{ '/records/parish/jefferson-davis-parish/sheriff/jeff-davis-8-2026/' | relative_url }}) — 2 files
 - [Louisiana House Commerce Committee — April 25, 2017]({{ '/records/state/louisiana-legislature/house-commerce-committee/2017-04-25/' | relative_url }}) — 1 file
 - [Louisiana Legislature — 2025 regular session]({{ '/records/state/louisiana-legislature/2025-regular-session/' | relative_url }}) — 2 files
 - [Louisiana Legislature — 2026 regular session]({{ '/records/state/louisiana-legislature/2026-regular-session/' | relative_url }}) — 16 files
+- [SEC IAPD — Dustin Roth Granger, CRD 4860359]({{ '/records/federal/sec/dustin-granger-crd-4860359/' | relative_url }}) — 1 file
 - [Starbase Louisiana — FAA FOIA]({{ '/records/federal/faa/starbase-louisiana-section-106/' | relative_url }}) — 1 file
 - [Sulphur City Council — selected 2026 records]({{ '/records/municipal/sulphur/city-council/2026/' | relative_url }}) — 35 files
 - [Vermilion Lock — National Register Eligibility Evaluation]({{ '/records/federal/usace/vermilion-lock/' | relative_url }}) — 1 file
@@ -104,7 +107,10 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 - [City Court of Lake Charles — Financial Reports]({{ '/records/municipal/lake-charles/city-court/' | relative_url }}) — 1 file
 - [City of Sulphur — FY2025 annual financial report]({{ '/records/municipal/sulphur/annual-financial-report-fy2025/' | relative_url }}) — 1 file
 - [District Attorney for the 14th Judicial District — Investigative Audit]({{ '/records/parish/calcasieu-parish/district-attorney-14th-judicial-district/' | relative_url }}) — 1 file
+- [Federal Election Commission — Dustin Granger, 2022 U.S. House filings]({{ '/records/federal/fec/dustin-granger-2022-us-house/' | relative_url }}) — 8 files
 - [Jefferson Davis Parish Police Jury — Financial Reports]({{ '/records/parish/jefferson-davis-parish/police-jury/' | relative_url }}) — 1 file
+- [Louisiana Board of Ethics — Dustin Granger campaign finance filings, 2021 State Senate and 2023 State Treasurer]({{ '/records/state/louisiana-board-of-ethics/dustin-granger-campaign-finance/' | relative_url }}) — 264 files
+- [Louisiana Legislative Auditor — school district consolidation, statistics, and property insurance, Report 40270005 (Nov. 2026)]({{ '/records/state/louisiana-legislative-auditor/40270005/' | relative_url }}) — 0 files
 - [Marsh Bayou Drainage District — Financial Statements]({{ '/records/parish/jefferson-davis-parish/marsh-bayou-drainage-district/' | relative_url }}) — 1 file
 
 
@@ -114,6 +120,8 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 - [Federal / Usao Wdla]({{ '/records/federal/usao-wdla/' | relative_url }}) — 3 files
 - [Louisiana Court of Appeal, Third Circuit]({{ '/records/courts/louisiana/third-circuit/' | relative_url }}) — 1 file
 - [State / Louisiana Supreme Court]({{ '/records/state/louisiana-supreme-court/' | relative_url }}) — 2 files
+- [United States v. Dusty Guidry]({{ '/records/courts/federal/wdla/usa-v-dusty-guidry/' | relative_url }}) — 0 files
+- [United States v. Leonard Franques]({{ '/records/courts/federal/wdla/usa-v-leonard-franques/' | relative_url }}) — 0 files
 - [Wdla / Usa V Gary Haynes]({{ '/records/courts/federal/wdla/usa-v-gary-haynes/' | relative_url }}) — 11 files
 - [Zelenak v. Beauregard Electric Cooperative, Inc. et al.]({{ '/records/courts/federal/wdla/zelenak-v-beauregard-electric-cooperative/' | relative_url }}) — 2 files
 
@@ -126,11 +134,17 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 
 ## Data centers
 
+- [Cameron Generation and data center records]({{ '/records/state/louisiana-department-of-environmental-quality/cameron-generation-data-centers/' | relative_url }}) — 0 files
 - [Meta Richland Parish data center — company webpage]({{ '/records/other-public-documents/meta-richland-data-center/' | relative_url }}) — 1 file
 
 
 ## Housing and homelessness
 
+- [City of Lake Charles — Mid-City Commerce records sought]({{ '/records/municipal/lake-charles/mid-city-commerce/' | relative_url }}) — 1 file
+- [HRI Communities — Mid-City Commerce project page]({{ '/records/other-public-documents/hri-communities/mid-city-commerce/' | relative_url }}) — 1 file
+- [HUD — Lake Charles Mid-City Choice Neighborhoods award summary]({{ '/records/federal/hud/choice-neighborhoods/lake-charles-mid-city/' | relative_url }}) — 1 file
+- [Lake Charles Choice Neighborhoods — housing project page]({{ '/records/other-public-documents/lake-charles-choice-neighborhoods/mid-city-commerce/' | relative_url }}) — 1 file
+- [LHC — 2025 LIHTC final rankings]({{ '/records/state/louisiana-housing-corporation/2025-lihtc-final-rankings/' | relative_url }}) — 1 file
 - [National Center for Homeless Education — student homelessness, 2020-21 to 2022-23]({{ '/records/federal/national-center-for-homeless-education/student-homelessness-2020-21-to-2022-23/' | relative_url }}) — 1 file
 - [U.S. Census Bureau — fourth quarter 2025 housing vacancies]({{ '/records/federal/us-census-bureau/housing-vacancies-q4-2025/' | relative_url }}) — 1 file
 
@@ -138,9 +152,3 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 ## Other archived collections
 
 - [Other Public Documents / Swla Corporate Contacts]({{ '/records/other-public-documents/swla-corporate-contacts/' | relative_url }}) — 4 files
-
-
-
----
-
-[Return to the topic guides]({{ '/topics/' | relative_url }}) · [Archive methodology]({{ '/methodology/' | relative_url }})

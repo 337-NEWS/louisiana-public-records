@@ -10,7 +10,7 @@ description: "Browse Courts public records by collection."
 
 # Courts
 
-**6 collections · 20 files**
+**8 collections · 20 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -37,6 +37,14 @@ Select a collection to see its individually downloadable records. Each collectio
 ### [Zelenak v. Beauregard Electric Cooperative, Inc. et al.]({{ '/records/courts/federal/wdla/zelenak-v-beauregard-electric-cooperative/' | relative_url }})
 
 2 archived files · [Open document list]({{ '/records/courts/federal/wdla/zelenak-v-beauregard-electric-cooperative/' | relative_url }})
+
+### [United States v. Dusty Guidry]({{ '/records/courts/federal/wdla/usa-v-dusty-guidry/' | relative_url }})
+
+0 archived files · [Open document list]({{ '/records/courts/federal/wdla/usa-v-dusty-guidry/' | relative_url }})
+
+### [United States v. Leonard Franques]({{ '/records/courts/federal/wdla/usa-v-leonard-franques/' | relative_url }})
+
+0 archived files · [Open document list]({{ '/records/courts/federal/wdla/usa-v-leonard-franques/' | relative_url }})
 
 ---
 

@@ -10,7 +10,7 @@ description: "Browse Public finance public records by collection."
 
 # Public finance
 
-**6 collections · 6 files**
+**9 collections · 278 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -37,6 +37,18 @@ Select a collection to see its individually downloadable records. Each collectio
 ### [Marsh Bayou Drainage District — Financial Statements]({{ '/records/parish/jefferson-davis-parish/marsh-bayou-drainage-district/' | relative_url }})
 
 1 archived file · [Open document list]({{ '/records/parish/jefferson-davis-parish/marsh-bayou-drainage-district/' | relative_url }})
+
+### [Federal Election Commission — Dustin Granger, 2022 U.S. House filings]({{ '/records/federal/fec/dustin-granger-2022-us-house/' | relative_url }})
+
+8 archived files · [Open document list]({{ '/records/federal/fec/dustin-granger-2022-us-house/' | relative_url }})
+
+### [Louisiana Board of Ethics — Dustin Granger campaign finance filings, 2021 State Senate and 2023 State Treasurer]({{ '/records/state/louisiana-board-of-ethics/dustin-granger-campaign-finance/' | relative_url }})
+
+264 archived files · [Open document list]({{ '/records/state/louisiana-board-of-ethics/dustin-granger-campaign-finance/' | relative_url }})
+
+### [Louisiana Legislative Auditor — school district consolidation, statistics, and property insurance, Report 40270005 (Nov. 2026)]({{ '/records/state/louisiana-legislative-auditor/40270005/' | relative_url }})
+
+0 archived files · [Open document list]({{ '/records/state/louisiana-legislative-auditor/40270005/' | relative_url }})
 
 ---
 

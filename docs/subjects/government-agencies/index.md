@@ -10,7 +10,7 @@ description: "Browse Government / agencies public records by collection."
 
 # Government / agencies
 
-**6 collections · 56 files**
+**9 collections · 60 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -37,6 +37,18 @@ Select a collection to see its individually downloadable records. Each collectio
 ### [Vermilion Lock — National Register Eligibility Evaluation]({{ '/records/federal/usace/vermilion-lock/' | relative_url }})
 
 1 archived file · [Open document list]({{ '/records/federal/usace/vermilion-lock/' | relative_url }})
+
+### [FINRA BrokerCheck — Dustin Roth Granger, CRD 4860359]({{ '/records/other-public-documents/finra/dustin-granger-crd-4860359/' | relative_url }})
+
+1 archived file · [Open document list]({{ '/records/other-public-documents/finra/dustin-granger-crd-4860359/' | relative_url }})
+
+### [Jefferson Davis Parish Sheriff's Office — November 2026 statement]({{ '/records/parish/jefferson-davis-parish/sheriff/jeff-davis-8-2026/' | relative_url }})
+
+2 archived files · [Open document list]({{ '/records/parish/jefferson-davis-parish/sheriff/jeff-davis-8-2026/' | relative_url }})
+
+### [SEC IAPD — Dustin Roth Granger, CRD 4860359]({{ '/records/federal/sec/dustin-granger-crd-4860359/' | relative_url }})
+
+1 archived file · [Open document list]({{ '/records/federal/sec/dustin-granger-crd-4860359/' | relative_url }})
 
 ---
 

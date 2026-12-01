@@ -45,19 +45,19 @@ LPSC proceedings, IRP documents, and selected MISO records.
 
 ## Browse all record subjects
 
-Every archived file is indexed within a subject and collection page.
+Browse source files by subject and collection. The collection pages link to downloads and repository documentation.
 
 | Subject | Collections | Source files |
 |:---|---:|---:|
-| [Courts]({{ '/subjects/courts/' | relative_url }}) | 6 | 20 |
-| [Data centers]({{ '/subjects/data-centers/' | relative_url }}) | 1 | 1 |
-| [Energy & utilities]({{ '/subjects/energy-utilities/' | relative_url }}) | 46 | 156 |
+| [Courts]({{ '/subjects/courts/' | relative_url }}) | 8 | 20 |
+| [Data centers]({{ '/subjects/data-centers/' | relative_url }}) | 2 | 1 |
+| [Energy & utilities]({{ '/subjects/energy-utilities/' | relative_url }}) | 47 | 156 |
 | [Environmental / coastal]({{ '/subjects/environment-coastal/' | relative_url }}) | 2 | 3 |
-| [Government / agencies]({{ '/subjects/government-agencies/' | relative_url }}) | 6 | 56 |
-| [Housing and homelessness]({{ '/subjects/housing-homelessness/' | relative_url }}) | 2 | 2 |
-| [LNG / pipelines and carbon storage]({{ '/subjects/lng-pipelines-carbon-storage/' | relative_url }}) | 4 | 6 |
+| [Government / agencies]({{ '/subjects/government-agencies/' | relative_url }}) | 9 | 60 |
+| [Housing and homelessness]({{ '/subjects/housing-homelessness/' | relative_url }}) | 7 | 7 |
+| [LNG / pipelines and carbon storage]({{ '/subjects/lng-pipelines-carbon-storage/' | relative_url }}) | 4 | 8 |
 | [Other archived collections]({{ '/subjects/other-records/' | relative_url }}) | 1 | 4 |
-| [Public finance]({{ '/subjects/public-finance/' | relative_url }}) | 6 | 6 |
+| [Public finance]({{ '/subjects/public-finance/' | relative_url }}) | 9 | 278 |
 | [Solar]({{ '/subjects/solar/' | relative_url }}) | 8 | 49 |
 
 ---

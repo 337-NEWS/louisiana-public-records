@@ -10,7 +10,7 @@ description: "Browse Housing and homelessness public records by collection."
 
 # Housing and homelessness
 
-**2 collections · 2 files**
+**7 collections · 7 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -21,6 +21,26 @@ Select a collection to see its individually downloadable records. Each collectio
 ### [U.S. Census Bureau — fourth quarter 2025 housing vacancies]({{ '/records/federal/us-census-bureau/housing-vacancies-q4-2025/' | relative_url }})
 
 1 archived file · [Open document list]({{ '/records/federal/us-census-bureau/housing-vacancies-q4-2025/' | relative_url }})
+
+### [City of Lake Charles — Mid-City Commerce records sought]({{ '/records/municipal/lake-charles/mid-city-commerce/' | relative_url }})
+
+1 archived file · [Open document list]({{ '/records/municipal/lake-charles/mid-city-commerce/' | relative_url }})
+
+### [HRI Communities — Mid-City Commerce project page]({{ '/records/other-public-documents/hri-communities/mid-city-commerce/' | relative_url }})
+
+1 archived file · [Open document list]({{ '/records/other-public-documents/hri-communities/mid-city-commerce/' | relative_url }})
+
+### [HUD — Lake Charles Mid-City Choice Neighborhoods award summary]({{ '/records/federal/hud/choice-neighborhoods/lake-charles-mid-city/' | relative_url }})
+
+1 archived file · [Open document list]({{ '/records/federal/hud/choice-neighborhoods/lake-charles-mid-city/' | relative_url }})
+
+### [Lake Charles Choice Neighborhoods — housing project page]({{ '/records/other-public-documents/lake-charles-choice-neighborhoods/mid-city-commerce/' | relative_url }})
+
+1 archived file · [Open document list]({{ '/records/other-public-documents/lake-charles-choice-neighborhoods/mid-city-commerce/' | relative_url }})
+
+### [LHC — 2025 LIHTC final rankings]({{ '/records/state/louisiana-housing-corporation/2025-lihtc-final-rankings/' | relative_url }})
+
+1 archived file · [Open document list]({{ '/records/state/louisiana-housing-corporation/2025-lihtc-final-rankings/' | relative_url }})
 
 ---
 

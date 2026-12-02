@@ -18,6 +18,8 @@ Pecan Island and Vermilion Parish are named in the requests.
 ## Timeline
 
 - [Detailed Project Osprey evidence timeline (March–November 2026)](project-osprey-timeline.md) — primary CPRA page references, subsequent official announcements and legislation, and pending permit verification.
+- [Project Osprey cooperative endeavor agreement](../../state/louisiana-economic-development/project-osprey/README.md) — agreement between the State of Louisiana and Space Exploration Technologies Corp., dated August 25, 2026.
+- [Pecan Island High School lease records response](../../state/university-of-louisiana-at-lafayette/pecan-island-high-school/README.md) — UL Lafayette response letter dated November 25, 2026.
 
 - 2026-03 through 2026-08: [CPRA records production, 38 pages (DocumentCloud)](https://www.documentcloud.org/documents/28880366-cpra-records1/?mode=document), including Project Osprey briefings and interagency correspondence. The production is heavily redacted; the date of release is not established here.
 - 2026-09-21: [FAA FOIA request](../../federal/faa/starbase-louisiana-section-106/request/2026-06147-dalton-barron-request.pdf).

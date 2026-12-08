@@ -10,7 +10,7 @@ description: "Archived source files: LPSC Docket U-37812 — Babel–Webre"
 
 # LPSC Docket U-37812 — Babel–Webre
 
-**3 archived files** · Energy & utilities
+**4 archived files** · Energy & utilities
 
 Source notes: [view original collection documentation](https://github.com/337-NEWS/louisiana-public-records/blob/main/state/louisiana-public-service-commission/u-37812/README.md).
 
@@ -21,6 +21,8 @@ The links below lead directly to the original archived files, without requiring 
 | [u37812 babel webre application 2025 12 23.pdf](https://github.com/337-NEWS/louisiana-public-records/raw/refs/heads/main/state/louisiana-public-service-commission/u-37812/u37812-babel-webre-application-2025-12-23.pdf) | PDF · 13.9 MB | [Source details](https://github.com/337-NEWS/louisiana-public-records/blob/main/state/louisiana-public-service-commission/u-37812/u37812-babel-webre-application-2025-12-23.pdf) |
 | [u37812 exhibit a uncontested settlement agreement 2026 09 30.pdf](https://github.com/337-NEWS/louisiana-public-records/raw/refs/heads/main/state/louisiana-public-service-commission/u-37812/u37812-exhibit-a-uncontested-settlement-agreement-2026-09-30.pdf) | PDF · 6.1 MB | [Source details](https://github.com/337-NEWS/louisiana-public-records/blob/main/state/louisiana-public-service-commission/u-37812/u37812-exhibit-a-uncontested-settlement-agreement-2026-09-30.pdf) |
 | [u37812 testimony chad ladner public redacted 2025 12.pdf](https://github.com/337-NEWS/louisiana-public-records/raw/refs/heads/main/state/louisiana-public-service-commission/u-37812/u37812-testimony-chad-ladner-public-redacted-2025-12.pdf) | PDF · 1 KB | [Source details](https://github.com/337-NEWS/louisiana-public-records/blob/main/state/louisiana-public-service-commission/u-37812/u37812-testimony-chad-ladner-public-redacted-2025-12.pdf) |
+
+| [LPSC written order U-37812 · November 23, 2026](https://github.com/337-NEWS/louisiana-public-records/raw/refs/heads/main/state/louisiana-public-service-commission/u-37812/u37812-order-2026-11-23.pdf) | PDF · 201.9 KB | [Official source](https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocumentDetails?documentId=182874) · [Agency PDF](https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=O4X4AZPciJo%3d) |
 
 ---
 

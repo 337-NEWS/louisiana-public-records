@@ -8,7 +8,7 @@ description: "Static, no-JavaScript directory of the Louisiana Public Records Ar
 
 # All document collections
 
-**97 collections · 586 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
+**99 collections · 593 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
 
 If you are researching a particular story, [start with the topic guides]({{ '/topics/' | relative_url }}) for curated links and essential context.
 
@@ -103,6 +103,10 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 
 ## Public finance
 
+### [Vermilion Parish — SpaceX infrastructure payment records]({{ '/records/parish/vermilion-parish/sheriff/spacex-infrastructure-payment-2026/' | relative_url }})
+
+3 archived files · [Open document list]({{ '/records/parish/vermilion-parish/sheriff/spacex-infrastructure-payment-2026/' | relative_url }})
+
 - [Beauregard Parish Sheriff — Financial Reports]({{ '/records/parish/beauregard-parish/sheriff/' | relative_url }}) — 1 file
 - [City Court of Lake Charles — Financial Reports]({{ '/records/municipal/lake-charles/city-court/' | relative_url }}) — 1 file
 - [City of Sulphur — FY2025 annual financial report]({{ '/records/municipal/sulphur/annual-financial-report-fy2025/' | relative_url }}) — 1 file
@@ -133,6 +137,10 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 
 
 ## Data centers
+
+### [Jefferson Davis Parish — Ordinance 2494 and adoption minutes]({{ '/records/parish/jefferson-davis-parish/police-jury/ordinance-2494-data-centers/' | relative_url }})
+
+2 archived files · [Open document list]({{ '/records/parish/jefferson-davis-parish/police-jury/ordinance-2494-data-centers/' | relative_url }})
 
 - [Cameron Generation and data center records]({{ '/records/state/louisiana-department-of-environmental-quality/cameron-generation-data-centers/' | relative_url }}) — 0 files
 - [Meta Richland Parish data center — company webpage]({{ '/records/other-public-documents/meta-richland-data-center/' | relative_url }}) — 1 file

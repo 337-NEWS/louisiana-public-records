@@ -10,7 +10,7 @@ description: "Browse Data centers public records by collection."
 
 # Data centers
 
-**2 collections · 1 files**
+**3 collections · 3 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -25,3 +25,7 @@ Select a collection to see its individually downloadable records. Each collectio
 ---
 
 [Back to all topics]({{ '/topics/' | relative_url }})
+
+### [Jefferson Davis Parish — Ordinance 2494 and adoption minutes]({{ '/records/parish/jefferson-davis-parish/police-jury/ordinance-2494-data-centers/' | relative_url }})
+
+2 archived files · [Open document list]({{ '/records/parish/jefferson-davis-parish/police-jury/ordinance-2494-data-centers/' | relative_url }})

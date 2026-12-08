@@ -10,7 +10,7 @@ description: "Browse Courts public records by collection."
 
 # Courts
 
-**8 collections · 20 files**
+**9 collections · 22 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -45,6 +45,10 @@ Select a collection to see its individually downloadable records. Each collectio
 ### [United States v. Leonard Franques]({{ '/records/courts/federal/wdla/usa-v-leonard-franques/' | relative_url }})
 
 0 archived files · [Open document list]({{ '/records/courts/federal/wdla/usa-v-leonard-franques/' | relative_url }})
+
+### [St. Landry Parish funding litigation — 27th Judicial District Court]({{ '/records/courts/louisiana/27th-jdc/st-landry-parish-funding/' | relative_url }})
+
+2 archived files · [Open document list]({{ '/records/courts/louisiana/27th-jdc/st-landry-parish-funding/' | relative_url }})
 
 ---
 

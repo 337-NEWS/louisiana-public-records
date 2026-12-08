@@ -10,7 +10,7 @@ description: "Browse Energy & utilities public records by collection."
 
 # Energy & utilities
 
-**47 collections · 156 files**
+**47 collections · 158 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -120,7 +120,7 @@ Select a collection to see its individually downloadable records. Each collectio
 
 ### [LPSC Docket U-37812 — Babel–Webre]({{ '/records/state/louisiana-public-service-commission/u-37812/' | relative_url }})
 
-3 archived files · [Open document list]({{ '/records/state/louisiana-public-service-commission/u-37812/' | relative_url }})
+4 archived files · [Open document list]({{ '/records/state/louisiana-public-service-commission/u-37812/' | relative_url }})
 
 ### [LPSC Docket U-37853 — Westlake and Waterford 6]({{ '/records/state/louisiana-public-service-commission/u-37853/' | relative_url }})
 
@@ -136,7 +136,7 @@ Select a collection to see its individually downloadable records. Each collectio
 
 ### [LPSC Docket U-37963 — Cleco ownership]({{ '/records/state/louisiana-public-service-commission/u-37963/' | relative_url }})
 
-9 archived files · [Open document list]({{ '/records/state/louisiana-public-service-commission/u-37963/' | relative_url }})
+10 archived files · [Open document list]({{ '/records/state/louisiana-public-service-commission/u-37963/' | relative_url }})
 
 ### [LPSC Docket U-37969 — Cleco rate case]({{ '/records/state/louisiana-public-service-commission/u-37969/' | relative_url }})
 

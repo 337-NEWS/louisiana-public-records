@@ -10,7 +10,7 @@ description: "Browse Public finance public records by collection."
 
 # Public finance
 
-**9 collections · 278 files**
+**10 collections · 281 files**
 
 Select a collection to see its individually downloadable records. Each collection page lists its source documents, file formats, sizes, and a link to its original repository location.
 
@@ -53,3 +53,7 @@ Select a collection to see its individually downloadable records. Each collectio
 ---
 
 [Back to all topics]({{ '/topics/' | relative_url }})
+
+### [Vermilion Parish — SpaceX infrastructure payment records]({{ '/records/parish/vermilion-parish/sheriff/spacex-infrastructure-payment-2026/' | relative_url }})
+
+3 archived files · [Open document list]({{ '/records/parish/vermilion-parish/sheriff/spacex-infrastructure-payment-2026/' | relative_url }})

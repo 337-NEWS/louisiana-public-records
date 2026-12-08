@@ -20,7 +20,14 @@ Selected public filings on the proposed ownership change. The Rob Kupchak testim
 - [u37963 exhibit jb 3](u37963-exhibit-jb-3.pdf) — [Download file](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/louisiana-public-service-commission/u-37963/u37963-exhibit-jb-3.pdf).
 - [u37963 joint application ownership change](u37963-joint-application-ownership-change.pdf) — [Download file](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/louisiana-public-service-commission/u-37963/u37963-joint-application-ownership-change.pdf).
 
+## Written order added December 8, 2026
+
+- [LPSC written order U-37963 and Attachment A · November 24, 2026](u37963-order-2026-11-24.pdf) · [Publisher file](https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=xJ6poNDXT8g%3d) · [LPSC document record](https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocumentDetails?documentId=182887)
+  - SHA-256: `2c1783f8b974a2832aeb5db95abf252560f3e4df276b77290b76b4f117aaa199`
+
+The order PDF was preserved byte-for-byte from the Commission portal.
+
 ## Archive metadata
 
-- Last reviewed: 2026-10-13
+- Last reviewed: 2026-12-08
 - Publication note: Filings and testimony report the positions of their authors; they do not by themselves establish agency findings.

@@ -10,7 +10,7 @@ description: "Archived source files: LPSC Docket U-37963 — Cleco ownership"
 
 # LPSC Docket U-37963 — Cleco ownership
 
-**9 archived files** · Energy & utilities
+**10 archived files** · Energy & utilities
 
 Source notes: [view original collection documentation](https://github.com/337-NEWS/louisiana-public-records/blob/main/state/louisiana-public-service-commission/u-37963/README.md).
 
@@ -27,6 +27,8 @@ The links below lead directly to the original archived files, without requiring 
 | [u37963 exhibit jb 2.pdf](https://github.com/337-NEWS/louisiana-public-records/raw/refs/heads/main/state/louisiana-public-service-commission/u-37963/u37963-exhibit-jb-2.pdf) | PDF · 1 KB | [Source details](https://github.com/337-NEWS/louisiana-public-records/blob/main/state/louisiana-public-service-commission/u-37963/u37963-exhibit-jb-2.pdf) |
 | [u37963 exhibit jb 3.pdf](https://github.com/337-NEWS/louisiana-public-records/raw/refs/heads/main/state/louisiana-public-service-commission/u-37963/u37963-exhibit-jb-3.pdf) | PDF · 5.6 MB | [Source details](https://github.com/337-NEWS/louisiana-public-records/blob/main/state/louisiana-public-service-commission/u-37963/u37963-exhibit-jb-3.pdf) |
 | [u37963 joint application ownership change.pdf](https://github.com/337-NEWS/louisiana-public-records/raw/refs/heads/main/state/louisiana-public-service-commission/u-37963/u37963-joint-application-ownership-change.pdf) | PDF · 7.0 MB | [Source details](https://github.com/337-NEWS/louisiana-public-records/blob/main/state/louisiana-public-service-commission/u-37963/u37963-joint-application-ownership-change.pdf) |
+
+| [LPSC written order U-37963 and Attachment A · November 24, 2026](https://github.com/337-NEWS/louisiana-public-records/raw/refs/heads/main/state/louisiana-public-service-commission/u-37963/u37963-order-2026-11-24.pdf) | PDF · 908.7 KB | [Official source](https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/DocumentDetails?documentId=182887) · [Agency PDF](https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=xJ6poNDXT8g%3d) |
 
 ---
 

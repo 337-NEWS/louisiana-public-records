@@ -8,7 +8,7 @@ description: "Static, no-JavaScript directory of the Louisiana Public Records Ar
 
 # All document collections
 
-**99 collections · 593 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
+**100 collections · 595 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
 
 If you are researching a particular story, [start with the topic guides]({{ '/topics/' | relative_url }}) for curated links and essential context.
 
@@ -119,6 +119,10 @@ If you are researching a particular story, [start with the topic guides]({{ '/to
 
 
 ## Courts
+
+### [St. Landry Parish funding litigation — 27th Judicial District Court]({{ '/records/courts/louisiana/27th-jdc/st-landry-parish-funding/' | relative_url }})
+
+2 archived files · [Open document list]({{ '/records/courts/louisiana/27th-jdc/st-landry-parish-funding/' | relative_url }})
 
 - [Brian R. Zelenak — LinkedIn experience page print (third-party context)]({{ '/records/other-public-documents/brian-zelenak-linkedin/' | relative_url }}) — 1 file
 - [Federal / Usao Wdla]({{ '/records/federal/usao-wdla/' | relative_url }}) — 3 files

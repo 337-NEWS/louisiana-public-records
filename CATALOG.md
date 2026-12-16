@@ -89,6 +89,7 @@ Browse by subject below or use the [knowledge indexes](indexes/README.md) for cr
 - [Project Osprey / Starbase Louisiana — documentary timeline, legislative and permitting cross-references](indexes/projects/project-osprey-timeline.md)
 - [Louisiana Economic Development — Project Osprey cooperative endeavor agreement](state/louisiana-economic-development/project-osprey/README.md)
 - [UL Lafayette — Pecan Island High School lease records response](state/university-of-louisiana-at-lafayette/pecan-island-high-school/README.md)
+- [McNeese State University — Persimmon solar funding and scholarship records](state/mcneese-state-university/persimmon-solar/README.md)
 
 - [Pecan Island / Starbase Louisiana — USACE FOIA](federal/usace/pecan-island-starbase-louisiana/README.md)
 - [Waterford 3 — draft water-discharge permit records](state/louisiana-department-of-environmental-quality/waterford-3/README.md)
@@ -132,4 +133,3 @@ Browse by subject below or use the [knowledge indexes](indexes/README.md) for cr
 - [Organizations](indexes/organizations/README.md): Beauregard Electric Cooperative, Entergy Louisiana, NextEra, Aypa, Orion, and others.
 - [Topics](indexes/topics/README.md): solar, public finance, litigation, public records, permitting, and more.
 - [Infrastructure](indexes/infrastructure/README.md): source-grounded navigation for generation, transmission, pipelines, and large-load customers.
-

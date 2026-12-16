@@ -17,6 +17,17 @@
 
 The agreement dates correspond to the Orion draft dates printed in the documents. “Final” follows CPSB's attachment title and does not establish execution of the agreement. The two agreement versions are preserved separately.
 
+## December 15, 2026 supplemental response
+
+CPSB supplied these four exhibits in response to a December 10, 2026 public-records request concerning Persimmon Gulch solar funding agreements. The exhibits are preserved as supplied and grouped by production date.
+
+| Archived record | Original attachment filename |
+| --- | --- |
+| [Exhibit 1](response/2026-12-15/exhibit-1.pdf) | `Exhibit 1.pdf` |
+| [Exhibit 2](response/2026-12-15/exhibit-2.pdf) | `Exhibit 2.pdf` |
+| [Exhibit 3](response/2026-12-15/exhibit-3.pdf) | `Exhibit 3.pdf` |
+| [Exhibit 4](response/2026-12-15/exhibit-4.pdf) | `Exhibit 4.pdf` |
+
 ## Provenance and preservation
 
 These three CPSB-produced PDFs were supplied as attachments in the October 19, 2026 response. They are archived together in `response/`, with neutral descriptive filenames. The final agreement's original attachment filename contains two spaces after the hyphen, retained in the filename mapping above.
@@ -32,9 +43,8 @@ Before committing, SHA-256 hashes were calculated independently for each downloa
 ## Archive metadata
 
 - Jurisdiction / source class: Parish-level public body, Calcasieu Parish, Louisiana
-- Archive status: Three response attachments archived; completeness of request fulfillment not established
+- Archive status: October response and December supplemental exhibits archived; completeness of request fulfillment not established
 - Received: 2026-10-19
-- Last reviewed: 2026-10-19
+- Last reviewed: 2026-12-16
 
 Inclusion preserves source records and does not independently verify statements within them.
-

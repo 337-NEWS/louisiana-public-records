@@ -25,7 +25,7 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
 
 ## Executed agreements
 
-- **[Louisiana Cooperative Endeavor Agreement](https://337-news.github.io/louisiana-public-records/parish/vermilion-parish/spacex-agreements/louisiana-cooperative-endeavor-agreement.pdf)** · 42 pp · 2380 KB  
+- **[Louisiana Cooperative Endeavor Agreement](https://337-news.github.io/louisiana-public-records/state/louisiana-economic-development/project-osprey/2026-08-25-project-osprey-cooperative-endeavor-agreement.pdf)** · 42 pp · 2380 KB  
   Dated 2026-08-25 · Louisiana and SpaceX · Executed · [Source via Vermilion United](https://drive.google.com/file/d/1Jkd64tIDowDED8LiRmiMS3N0FcJibQgN/view)
 - **[Vermilion Parish PILOT lease • Times copy](https://337-news.github.io/louisiana-public-records/parish/vermilion-parish/spacex-agreements/vermilion-parish-pilot-lease-times-copy.pdf)** · 168 pp · 6372 KB  
   Dated 2026-08-25 · Vermilion Parish IDB and SpaceX · Executed · [Source via The Vermilion Times](https://thevermiliontimes.com/docs/2026-08-25-spacex-vermilion-idb-pilot-lease-agreement-full.pdf)
@@ -328,7 +328,7 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
   UL Lafayette records production · Lease or supporting record · [Source via Vermilion United](https://drive.google.com/file/d/1A-slUI6M0844K9Zy9KF18fWX2jFHhwDC/view)
 - **[Minutes-August-28-2025 - 17pgs](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/ul-lafayette/pecan-island-school/_supplement/minutes-august-28-2025-17pgs.pdf)** · 17 pp · 540 KB  
   UL Lafayette records production · Lease or supporting record · [Source via Vermilion United](https://drive.google.com/file/d/1JNMMY1kIe_1mTajleaFk6-_yH_wqRCXC/view)
-- **[PRR Response Letter 2026-11-25](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/ul-lafayette/pecan-island-school/_supplement/prr-response-letter-2026-11-25.pdf)** · 5 pp · 2738 KB  
+- **[PRR Response Letter 2026-11-25](https://337-news.github.io/louisiana-public-records/state/university-of-louisiana-at-lafayette/pecan-island-high-school/2026-11-25-public-records-response-letter.pdf)** · 5 pp · 2738 KB  
   UL Lafayette records production · Lease or supporting record · [Source via Vermilion United](https://drive.google.com/file/d/1PkDwLsfSFj2mS7L_G67KD2--EAl90qr4/view)
 
 ## PILOT payments

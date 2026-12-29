@@ -2570,10 +2570,10 @@
     "utc": "2026-12-29T23:39:09.562022+00:00",
     "created_pdf": "D:20260825132212-06'00'",
     "modified_pdf": "D:20260825133845-05'00'",
-    "path": "parish/vermilion-parish/spacex-agreements/louisiana-cooperative-endeavor-agreement.pdf",
+    "path": "state/louisiana-economic-development/project-osprey/2026-08-25-project-osprey-cooperative-endeavor-agreement.pdf",
     "public_bytes": 2380245,
     "public_sha256": "de7ed69d5df76bf9e94aa4694314606bd45ce03226487dcc07973c0e115111dd",
-    "download": "https://337-news.github.io/louisiana-public-records/parish/vermilion-parish/spacex-agreements/louisiana-cooperative-endeavor-agreement.pdf"
+    "download": "https://337-news.github.io/louisiana-public-records/state/louisiana-economic-development/project-osprey/2026-08-25-project-osprey-cooperative-endeavor-agreement.pdf"
   },
   {
     "number": 94,
@@ -3451,7 +3451,7 @@
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
     "status": "Lease or supporting record",
-    "document_date": "",
+    "document_date": "2026-11-25",
     "filing_date": "",
     "capture_date": "",
     "sonris": "",
@@ -3466,10 +3466,10 @@
     "utc": "2026-12-29T23:39:33.348766+00:00",
     "created_pdf": "D:20261125095334-06'00''",
     "modified_pdf": "D:20261125095334-06'00''",
-    "path": "state/ul-lafayette/pecan-island-school/_supplement/prr-response-letter-2026-11-25.pdf",
+    "path": "state/university-of-louisiana-at-lafayette/pecan-island-high-school/2026-11-25-public-records-response-letter.pdf",
     "public_bytes": 2737837,
     "public_sha256": "53f57e2b3cbda773b5fd5c9e001271cf10d58dfb62f3bbf334f09baba9029027",
-    "download": "https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/ul-lafayette/pecan-island-school/_supplement/prr-response-letter-2026-11-25.pdf"
+    "download": "https://337-news.github.io/louisiana-public-records/state/university-of-louisiana-at-lafayette/pecan-island-high-school/2026-11-25-public-records-response-letter.pdf"
   },
   {
     "number": 149,

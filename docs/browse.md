@@ -12,7 +12,7 @@ description: "Static, no-JavaScript directory of the Louisiana Public Records Ar
 
 Vermilion Parish · 156 records including earlier applications and redacted snapshots.
 
-**101 collections · 748 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
+**101 collections · 746 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
 
 If you are researching a particular story, [start with the topic guides]({{ '/topics/' | relative_url }}) for curated links and essential context.
 

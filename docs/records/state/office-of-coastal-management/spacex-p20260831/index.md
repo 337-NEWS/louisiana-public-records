@@ -37,14 +37,14 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
 - **[September project narrative • 23456711](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/september-project-narrative-23456711.pdf)** · 44 pp · 1523 KB  
   Dated 2026-09 · SpaceX / DDG · September version replaced November 9 per Vermilion United · [Source via Vermilion United](https://drive.google.com/file/d/1K6SFv7VKO2SiZGI1txb1OQdxkj6cay2a/view)
 - **[November project narrative • 23516082](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/november-project-narrative-23516082.pdf)** · 82 pp · 5027 KB  
-  Dated 2026-11 · SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/1ABof17UbF9IZ6hf-GO2LThqFw8CzRAea/view)
+  Dated 2026-11 · Filed 2026-11-09 · SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/1ABof17UbF9IZ6hf-GO2LThqFw8CzRAea/view)
 - **[Sept 2026 - Project Narrative, first version (Sept 25) • 23456498](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/sept-2026-project-narrative-first-version-sept-25-23456498.pdf)** · 44 pp · 1518 KB  
   Dated 2026-09 · SpaceX / DDG · September version replaced November 9 per Vermilion United · [Source via Vermilion United](https://drive.google.com/file/d/1xI8bDqRWQx579fB7HoA0ITirZDEhtdbB/view)
 
 ## Environment and hydrology
 
 - **[September threatened and endangered species report • 23456495](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/september-threatened-and-endangered-species-report-23456495.pdf)** · 192 pp · 4817 KB  
-  Fenstermaker for SpaceX · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/166oElMob8igr2uo5SFORxZiYb_rfViav/view)
+  Filed 2026-09-25 · Fenstermaker for SpaceX · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/166oElMob8igr2uo5SFORxZiYb_rfViav/view)
 - **[December threatened and endangered species report • 23559510](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/december-threatened-and-endangered-species-report-23559510.pdf)** · 191 pp · 8097 KB  
   Filed 2026-12-23 · Fenstermaker for SpaceX · December revision · [Source via Vermilion United](https://drive.google.com/file/d/1Mq4OkdHO4-xnWyP8Yr_i8Ike9qJf8KKp/view)
 - **[Temporary workspace restoration plan • 23559509](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/temporary-workspace-restoration-plan-23559509.pdf)** · 20 pp · 1879 KB  
@@ -107,7 +107,7 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
 ## Engineering
 
 - **[November impacts table and Gulf wharf drawings • 23516079](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/november-impacts-table-and-gulf-wharf-drawings-23516079.pdf)** · 30 pp · 7560 KB  
-  SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/1MGaD-ZG1fxteQEH0ZGPHmpdBuSM1DzT8/view)
+  SpaceX / DDG · Earlier impacts table • superseded December 23 · [Source via Vermilion United](https://drive.google.com/file/d/1MGaD-ZG1fxteQEH0ZGPHmpdBuSM1DzT8/view)
 - **[December impacts table • 23559508](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/december-impacts-table-23559508.pdf)** · 1 pp · 383 KB  
   Filed 2026-12-23 · SpaceX / DDG · December revision · [Source via Vermilion United](https://drive.google.com/file/d/1ufvD1SRKI2uTTxs3QBCS7MFAvBQcLbHP/view)
 - **[LA 3147 bridge and canal dredging • sheets 65–79 • 23549914](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/la-3147-bridge-and-canal-dredging-sheets-65-79-23549914.pdf)** · 15 pp · 5922 KB  
@@ -175,19 +175,19 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
 - **[Dec 15 2026 - Roadway drawings, sheets 22-34 • 23549931](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/dec-15-2026-roadway-drawings-sheets-22-34-23549931.pdf)** · 13 pp · 3118 KB  
   Filed 2026-12-15 · SpaceX / DDG · Application material · [Source via Vermilion United](https://drive.google.com/file/d/10LxWsHrLSOQpaDWU1yMSDYQ1SKSuywnl/view)
 - **[Dec 15 2026 - Table A - Impacts Summary • 23549915](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/dec-15-2026-table-a-impacts-summary-23549915.pdf)** · 1 pp · 383 KB  
-  SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/1kZHXJ0nCHhr5zWh83u3DUMdTjSpw25io/view)
+  SpaceX / DDG · Earlier impacts table • superseded December 23 · [Source via Vermilion United](https://drive.google.com/file/d/1kZHXJ0nCHhr5zWh83u3DUMdTjSpw25io/view)
 - **[November overview figures • 23516078](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/november-overview-figures-23516078.pdf)** · 6 pp · 8234 KB  
   SpaceX / DDG · Application material · [Source via Vermilion United](https://drive.google.com/file/d/1KAVYbqs91qbVzscLdOiFRsS-0-zEp8MB/view)
 - **[November alternatives figures • part 1 • 23516080](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/november-alternatives-figures-part-1-23516080.pdf)** · 33 pp · 7945 KB  
-  SpaceX / DDG · Application material · [Source via Vermilion United](https://drive.google.com/file/d/1RNLHyuZwS01neenUpqwXf3vEI2QeTKCe/view)
+  Filed 2026-11-09 · SpaceX / DDG · Application material · [Source via Vermilion United](https://drive.google.com/file/d/1RNLHyuZwS01neenUpqwXf3vEI2QeTKCe/view)
 - **[November alternatives figures • part 2 • 23516081](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/november-alternatives-figures-part-2-23516081.pdf)** · 34 pp · 8193 KB  
-  SpaceX / DDG · Application material · [Source via Vermilion United](https://drive.google.com/file/d/1Fd90FPafW6GeWQXH-YF0ePn81zdDTniJ/view)
+  Filed 2026-11-09 · SpaceX / DDG · Application material · [Source via Vermilion United](https://drive.google.com/file/d/1Fd90FPafW6GeWQXH-YF0ePn81zdDTniJ/view)
 - **[November inland wharf drawings • 23516083](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/november-inland-wharf-drawings-23516083.pdf)** · 41 pp · 10173 KB  
-  SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/16iPDghpsx14yqfeXXJqIF_sp3jIKNqhP/view)
+  Filed 2026-11-09 · SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/16iPDghpsx14yqfeXXJqIF_sp3jIKNqhP/view)
 - **[November canal dredging drawings • 23516084](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/november-canal-dredging-drawings-23516084.pdf)** · 73 pp · 5650 KB  
-  SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/17yGguY_86e87AX6R1u92tsOLj8fbo__w/view)
+  Filed 2026-11-09 · SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/17yGguY_86e87AX6R1u92tsOLj8fbo__w/view)
 - **[November roadway drawings • 23516085](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/november-roadway-drawings-23516085.pdf)** · 35 pp · 10195 KB  
-  SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/15Z6j2jWlyhkhMwnibwRulxT_7YnjViHu/view)
+  Filed 2026-11-09 · SpaceX / DDG · Earlier revision • see December filings · [Source via Vermilion United](https://drive.google.com/file/d/15Z6j2jWlyhkhMwnibwRulxT_7YnjViHu/view)
 - **[DDG response to state review • 23516086](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/ddg-response-to-state-review-23516086.pdf)** · 12 pp · 419 KB  
   Dated 2026-11-09 · SpaceX / DDG · Application material · [Source via Vermilion United](https://drive.google.com/file/d/1LaHWt-p7MjvVYtTLTwijyZCLFjn-SQJD/view)
 
@@ -196,7 +196,7 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
 - **[Louisiana request for information • 23527618](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/louisiana-request-for-information-23527618.pdf)** · 7 pp · 38 KB  
   Dated 2026-11-23 · Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/1R-KBMRc5T38bNB_Q1scPHCzQhLOt1hwj/view)
 - **[State hearing notice • February 3, 2027 hearing • 23563371](https://337-news.github.io/louisiana-public-records/state/office-of-coastal-management/spacex-p20260831/state-hearing-notice-february-3-2027-hearing-23563371.pdf)** · 1 pp · 298 KB  
-  Dated 2027-01-02 · Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/11Zx2CuILlDnZPdkTWgQ_KW2cGywmLzq0/view)
+  Dated 2027-01-02 · Louisiana Department of Conservation and Energy · Public notice · [Source via Vermilion United](https://drive.google.com/file/d/11Zx2CuILlDnZPdkTWgQ_KW2cGywmLzq0/view)
 - **[Dec 8 2026 - State Checklist • 23542799](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/dec-8-2026-state-checklist-23542799.pdf)** · 3 pp · 8 KB  
   Dated 2026-12-08 · Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/1VPRgYJNCumT1astzzGs0T2eWlwof92jr/view)
 - **[Dec 8 2026 - State or Local Concern form • 23542801](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/dec-8-2026-state-or-local-concern-form-23542801.pdf)** · 1 pp · 21 KB  
@@ -230,15 +230,15 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
 - **[Application checklist • 23522288](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/application-checklist-23522288.pdf)** · 3 pp · 8 KB  
   Dated 2026-11-17 · Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/1tq9jDpO5WsLQc354rLODwOjkj7dNrvRi/view)
 - **[State correspondence to project agent • 23522289](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/state-correspondence-to-project-agent-23522289.pdf)** · 2 pp · 39 KB  
-  Dated 2026-11-17 · Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/19zv2oFkTWP-BP5ok4yTcpIhBvRYWzhw8/view)
+  Dated 2026-11-17 · Louisiana Department of Conservation and Energy · Acknowledgement · [Source via Vermilion United](https://drive.google.com/file/d/19zv2oFkTWP-BP5ok4yTcpIhBvRYWzhw8/view)
 - **[Basic findings and guideline conformance • 23523839](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/basic-findings-and-guideline-conformance-23523839.pdf)** · 7 pp · 24 KB  
   Dated 2026-11-18 · Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/1-BmjWXalFzbB4OhfLNvsGz34M2Y7Yvu_/view)
 - **[State project review • 23524703](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/state-project-review-23524703.pdf)** · 2 pp · 6 KB  
-  Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/1_Rkb6b46NFLpQqnUnzetU8U7E6nQqepC/view)
+  Louisiana Department of Conservation and Energy · Joint public notice · [Source via Vermilion United](https://drive.google.com/file/d/1_Rkb6b46NFLpQqnUnzetU8U7E6nQqepC/view)
 - **[Section 106 automated response • 23524714](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/section-106-automated-response-23524714.pdf)** · 1 pp · 43 KB  
   Dated 2026-11-18 · Louisiana DCRT · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/1_9pMyVZScd9qdqjpRHS_LCyNtwlD6BSp/view)
 - **[State correspondence to USACE • 23527617](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/state-correspondence-to-usace-23527617.pdf)** · 1 pp · 40 KB  
-  Dated 2026-11-23 · Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/1fjDQWPFh5JDpJtzyTPwJzg4G1edZhgdg/view)
+  Dated 2026-11-23 · Louisiana Department of Conservation and Energy · Letter of inconsistency · [Source via Vermilion United](https://drive.google.com/file/d/1fjDQWPFh5JDpJtzyTPwJzg4G1edZhgdg/view)
 - **[Joint application tracker](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/state/office-of-coastal-management/spacex-p20260831/_supplement/joint-application-tracker.pdf)** · 1 pp · 107 KB  
   Louisiana Department of Conservation and Energy · Agency record · [Source via Vermilion United](https://drive.google.com/file/d/1ZsqyilUe0ZhfTOjKm0y4JB8bLBByMyBI/view)
 
@@ -275,13 +275,13 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
 - **[Executed - Resolution Authorizing Engagement of Counsel (Vermilion IDB)](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/spacex-agreements/_supplement/executed-resolution-authorizing-engagement-of-counsel-vermilion-idb.pdf)** · 3 pp · 428 KB  
   Vermilion Parish IDB · Meeting record · [Source via Vermilion United](https://drive.google.com/file/d/1sALgT0RsAL7vGPsnvH0O_K1ngqJDLkeA/view)
 - **[2026-07-23 Vermilion Parish IDB Meeting Notice and Agenda](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/spacex-agreements/_supplement/2026-07-23-vermilion-parish-idb-meeting-notice-and-agenda.pdf)** · 1 pp · 64 KB  
-  Vermilion Parish IDB · Meeting record · [Source via Vermilion United](https://drive.google.com/file/d/1trpGpMmwXH2epHyvVD4HmkwV_ELa6L5-/view)
+  Dated 2026-07-23 · Vermilion Parish IDB · Meeting record · [Source via Vermilion United](https://drive.google.com/file/d/1trpGpMmwXH2epHyvVD4HmkwV_ELa6L5-/view)
 - **[Vermilion Parish IDB Minutes - July 23  2026 (APPROVED)](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/spacex-agreements/_supplement/vermilion-parish-idb-minutes-july-23-2026-approved.pdf)** · 6 pp · 137 KB  
-  Vermilion Parish IDB · Meeting record · [Source via Vermilion United](https://drive.google.com/file/d/1azo9KumX6yu5hEb_clU5JFU4TswQ13al/view)
+  Dated 2026-07-23 · Vermilion Parish IDB · Meeting record · [Source via Vermilion United](https://drive.google.com/file/d/1azo9KumX6yu5hEb_clU5JFU4TswQ13al/view)
 - **[2026-08-25 Vermilion Parish IDB Meeting Notice and Agenda](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/spacex-agreements/_supplement/2026-08-25-vermilion-parish-idb-meeting-notice-and-agenda.pdf)** · 1 pp · 116 KB  
-  Vermilion Parish IDB · Meeting record · [Source via Vermilion United](https://drive.google.com/file/d/16ZlEKcqVXp6XnAuMYVaktJ541Xq2FUc9/view)
+  Dated 2026-08-25 · Vermilion Parish IDB · Meeting record · [Source via Vermilion United](https://drive.google.com/file/d/16ZlEKcqVXp6XnAuMYVaktJ541Xq2FUc9/view)
 - **[Vermilion Parish IDB Minutes - August 25  2026 (DRAFT)](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/spacex-agreements/_supplement/vermilion-parish-idb-minutes-august-25-2026-draft.pdf)** · 4 pp · 181 KB  
-  Vermilion Parish IDB · Draft · [Source via Vermilion United](https://drive.google.com/file/d/1Pesuy2R0-i4sFT-WXf0c1ehk2v2I0INz/view)
+  Dated 2026-08-25 · Vermilion Parish IDB · Draft · [Source via Vermilion United](https://drive.google.com/file/d/1Pesuy2R0-i4sFT-WXf0c1ehk2v2I0INz/view)
 
 ## Recorded instruments
 
@@ -334,7 +334,7 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
 ## PILOT payments
 
 - **[SpaceX PILOT Lease Agreement Cited Sections](https://337-news.github.io/louisiana-public-records/parish/vermilion-parish/sheriff/spacex-infrastructure-payment-2026/spacex-lease-excerpts.pdf)** · 23 pp · 782 KB  
-  Vermilion Parish Sheriff · Official website · [Source via Vermilion Parish Sheriff](https://vermilionsheriff.gov/transparency/spacex-pilot/files/2026/SpaceX-PILOT-Lease-Agreement-Cited-Sections.pdf)
+  Vermilion Parish IDB and SpaceX · Lease excerpts · [Source via Vermilion Parish IDB and SpaceX](https://vermilionsheriff.gov/transparency/spacex-pilot/files/2026/SpaceX-PILOT-Lease-Agreement-Cited-Sections.pdf)
 - **[PILOT 2026 Infrastructure Payment Statement Vermilion Parish School Board](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/sheriff/spacex-pilot/_supplement/pilot-2026-infrastructure-payment-statement-vermilion-parish-school-board.pdf)** · 1 pp · 84 KB  
   Vermilion Parish Sheriff · Official website · [Source via Vermilion Parish Sheriff](https://vermilionsheriff.gov/transparency/spacex-pilot/files/2026/PILOT-2026-Infrastructure-Payment-Statement-Vermilion-Parish-School-Board.pdf)
 - **[PILOT 2026 Infrastructure Payment Statement Vermilion Parish Sheriff](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/sheriff/spacex-pilot/_supplement/pilot-2026-infrastructure-payment-statement-vermilion-parish-sheriff.pdf)** · 1 pp · 84 KB  
@@ -363,3 +363,7 @@ permalink: /records/state/office-of-coastal-management/spacex-p20260831/
   Vermilion Parish Sheriff · Official website · [Source via Vermilion Parish Sheriff](https://vermilionsheriff.gov/transparency/spacex-pilot/files/2026/PILOT-2026-Interest-2026-11-Statement-Teche-Vermilion-Fresh-Water-District.pdf)
 - **[PILOT 2026 Interest 2026 11 Distribution Summary](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/sheriff/spacex-pilot/_supplement/pilot-2026-interest-2026-11-distribution-summary.pdf)** · 1 pp · 87 KB  
   Vermilion Parish Sheriff · Official website · [Source via Vermilion Parish Sheriff](https://vermilionsheriff.gov/transparency/spacex-pilot/files/2026/PILOT-2026-Interest-2026-11-Distribution-Summary.pdf)
+- **[PILOT 2026 Bank Statement 2026 11](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/sheriff/spacex-pilot/_supplement/pilot-2026-bank-statement-2026-11.pdf)** · 4 pp · 1376 KB  
+  Dated 2026-11-30 · Vermilion Bank & Trust · Publisher-redacted statement · [Source via Vermilion Bank & Trust](https://vermilionsheriff.gov/transparency/spacex-pilot/files/2026/PILOT-2026-Bank-Statement-2026-11.pdf)
+- **[SpaceX PILOT IDB Counsel Letter 2026 11 20 with Lease](https://raw.githubusercontent.com/337-NEWS/louisiana-public-records/main/parish/vermilion-parish/sheriff/spacex-pilot/_supplement/spacex-pilot-idb-counsel-letter-2026-11-20-with-lease.pdf)** · 64 pp · 14290 KB  
+  Dated 2026-11-20 · Vermilion Parish IDB · Letter with attached lease text · [Source via Vermilion Parish IDB](https://vermilionsheriff.gov/transparency/spacex-pilot/files/documents/SpaceX-PILOT-IDB-Counsel-Letter-2026-11-20-with-Lease.pdf)

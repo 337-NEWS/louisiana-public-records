@@ -86,6 +86,8 @@ Browse by subject below or use the [knowledge indexes](indexes/README.md) for cr
 
 ## Environmental / coastal
 
+- [SpaceX in Vermilion Parish • Permits, agreements and payments](state/office-of-coastal-management/spacex-p20260831/README.md)
+
 - [Project Osprey / Starbase Louisiana — documentary timeline, legislative and permitting cross-references](indexes/projects/project-osprey-timeline.md)
 - [Louisiana Economic Development — Project Osprey cooperative endeavor agreement](state/louisiana-economic-development/project-osprey/README.md)
 - [UL Lafayette — Pecan Island High School lease records response](state/university-of-louisiana-at-lafayette/pecan-island-high-school/README.md)

@@ -6,6 +6,8 @@ updated: 2026-11-11
 
 # Starbase Louisiana / Pecan Island records
 
+[Permits and agreements](https://337-news.github.io/louisiana-public-records/records/state/office-of-coastal-management/spacex-p20260831/)
+
 ## Overview
 Two archived FOIA requests seek federal cultural-resource and Section 106 records associated with Starbase Louisiana and Pecan Island. A separate, externally hosted 38-page CPRA records production documents Louisiana Economic Development's Project Osprey planning and interagency correspondence from March–August 2026. The FOIA requests document the scope of those requests, not agency findings or a completed project.
 

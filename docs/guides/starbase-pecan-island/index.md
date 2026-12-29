@@ -10,6 +10,8 @@ description: "Federal FOIA request records and related state coastal-management 
 
 # Starbase Louisiana and Pecan Island
 
+[SpaceX permits, agreements and payments]({{ "/records/state/office-of-coastal-management/spacex-p20260831/" | relative_url }}) · P20260831 and MVN-2026-00521-SGG
+
 This guide distinguishes **requests for records** from agency responses and project approvals. The identified FAA and USACE files are requests; they should not be described as completed productions.
 
 ## Federal FOIA request files

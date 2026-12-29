@@ -8,7 +8,11 @@ description: "Static, no-JavaScript directory of the Louisiana Public Records Ar
 
 # All document collections
 
-**100 collections · 595 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
+### [SpaceX permits, agreements and payments]({{ "/records/state/office-of-coastal-management/spacex-p20260831/" | relative_url }})
+
+Vermilion Parish · 154 records including earlier applications and redacted snapshots.
+
+**101 collections · 746 indexed files.** This is a plain directory—no search engine, JavaScript, PDF loading or external API requests. Select a collection to see the individual document-download links.
 
 If you are researching a particular story, [start with the topic guides]({{ '/topics/' | relative_url }}) for curated links and essential context.
 

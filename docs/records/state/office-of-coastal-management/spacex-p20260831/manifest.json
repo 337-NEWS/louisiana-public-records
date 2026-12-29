@@ -1,6 +1,8 @@
 [
   {
     "number": 0,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix A - Overview Figures • 23456491",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -27,6 +29,8 @@
   },
   {
     "number": 1,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 1-15 • 23461347",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -53,6 +57,8 @@
   },
   {
     "number": 2,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 16-21 • 23461363",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -79,6 +85,8 @@
   },
   {
     "number": 3,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 22-32 • 23461338",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -105,6 +113,8 @@
   },
   {
     "number": 4,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 33-50 • 23461348",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -131,6 +141,8 @@
   },
   {
     "number": 5,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 51-57 • 23461364",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -157,6 +169,8 @@
   },
   {
     "number": 6,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 58-65 • 23461365",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -183,6 +197,8 @@
   },
   {
     "number": 7,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 66-71 • 23461366",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -209,6 +225,8 @@
   },
   {
     "number": 8,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 72-76 • 23461367",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -235,6 +253,8 @@
   },
   {
     "number": 9,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 77-87 • 23461350",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -261,6 +281,8 @@
   },
   {
     "number": 10,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 88-97 • 23461368",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -287,6 +309,8 @@
   },
   {
     "number": 11,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 98-107 • 23461351",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -313,6 +337,8 @@
   },
   {
     "number": 12,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 108-118 • 23461369",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -339,6 +365,8 @@
   },
   {
     "number": 13,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 119-129 • 23461349",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -365,6 +393,8 @@
   },
   {
     "number": 14,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix B - Impact Figures, pages 130-142 • 23461354",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -391,6 +421,8 @@
   },
   {
     "number": 15,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Appendix C - Alternatives Figures • 23456494",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -417,6 +449,8 @@
   },
   {
     "number": 16,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "September project narrative • 23456711",
     "category": "Project narratives",
     "origin": "SpaceX / DDG",
@@ -443,6 +477,8 @@
   },
   {
     "number": 17,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sept 2026 - Project Narrative, first version (Sept 25) • 23456498",
     "category": "Project narratives",
     "origin": "SpaceX / DDG",
@@ -469,6 +505,8 @@
   },
   {
     "number": 18,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Hydrologic modification impact analysis • 23541351",
     "category": "Environment and hydrology",
     "origin": "Fenstermaker for SpaceX",
@@ -495,6 +533,8 @@
   },
   {
     "number": 19,
+    "state_catalog_date": "2026-12-08",
+    "state_catalog_title": "Application Checklist",
     "title": "Dec 8 2026 - State Checklist • 23542799",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -521,6 +561,8 @@
   },
   {
     "number": 20,
+    "state_catalog_date": "2026-12-08",
+    "state_catalog_title": "State/Local Concern Determination",
     "title": "Dec 8 2026 - State or Local Concern form • 23542801",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -547,6 +589,8 @@
   },
   {
     "number": 21,
+    "state_catalog_date": "2026-12-08",
+    "state_catalog_title": "Special Consideration/Preliminary Determinations",
     "title": "Dec 8 2026 - State Special Considerations form • 23542800",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -573,6 +617,8 @@
   },
   {
     "number": 22,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Appendix A - Overview Figures • 23549916",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -599,6 +645,8 @@
   },
   {
     "number": 23,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Canal Dredging drawings, sheets 0-15 • 23549917",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -625,6 +673,8 @@
   },
   {
     "number": 24,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Canal Dredging drawings, sheets 16-26 • 23549918",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -651,6 +701,8 @@
   },
   {
     "number": 25,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Canal Dredging drawings, sheets 27-35 • 23549919",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -677,6 +729,8 @@
   },
   {
     "number": 26,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Canal Dredging drawings, sheets 36-45 • 23549920",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -703,6 +757,8 @@
   },
   {
     "number": 27,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Canal Dredging drawings, sheets 46-56 • 23549921",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -729,6 +785,8 @@
   },
   {
     "number": 28,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Canal Dredging drawings, sheets 57-64 • 23549922",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -755,6 +813,8 @@
   },
   {
     "number": 29,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "LA 3147 bridge and canal dredging • sheets 65–79 • 23549914",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -781,6 +841,8 @@
   },
   {
     "number": 30,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Gulf Wharf drawings, sheets 0-20 • 23549923",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -807,6 +869,8 @@
   },
   {
     "number": 31,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Gulf Wharf drawings, sheets 21-28 • 23549926",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -833,6 +897,8 @@
   },
   {
     "number": 32,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Inland Wharf drawings, sheets 0-10 • 23549928",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -859,6 +925,8 @@
   },
   {
     "number": 33,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Inland Wharf drawings, sheets 11-21 • 23549924",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -885,6 +953,8 @@
   },
   {
     "number": 34,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Inland Wharf drawings, sheets 22-31 • 23549925",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -911,6 +981,8 @@
   },
   {
     "number": 35,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Inland Wharf drawings, sheets 32-40 • 23549929",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -937,6 +1009,8 @@
   },
   {
     "number": 36,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Roadway drawings • sheets 0–21 • 23549930",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -963,6 +1037,8 @@
   },
   {
     "number": 37,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Roadway drawings, sheets 22-34 • 23549931",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -989,6 +1065,8 @@
   },
   {
     "number": 38,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Dec 15 2026 - Table A - Impacts Summary • 23549915",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -1015,6 +1093,8 @@
   },
   {
     "number": 39,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "December threatened and endangered species report • 23559510",
     "category": "Environment and hydrology",
     "origin": "Fenstermaker for SpaceX",
@@ -1041,6 +1121,8 @@
   },
   {
     "number": 40,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "December impacts table • 23559508",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -1067,6 +1149,8 @@
   },
   {
     "number": 41,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Temporary workspace restoration plan • 23559509",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1093,6 +1177,8 @@
   },
   {
     "number": 42,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "USACE public notice and plans • MVN-2026-00521-SGG",
     "category": "Federal review",
     "origin": "USACE New Orleans District",
@@ -1119,6 +1205,8 @@
   },
   {
     "number": 43,
+    "state_catalog_date": "2026-12-29",
+    "state_catalog_title": "Public Notice",
     "title": "State hearing notice • February 3, 2027 hearing • 23563371",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -1145,6 +1233,8 @@
   },
   {
     "number": 44,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Application page saved Dec 11 2026",
     "category": "Application snapshots",
     "origin": "SpaceX / Louisiana CUPS",
@@ -1171,6 +1261,8 @@
   },
   {
     "number": 45,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Joint permit application • December 29 capture",
     "category": "Application snapshots",
     "origin": "SpaceX / Louisiana CUPS",
@@ -1197,6 +1289,8 @@
   },
   {
     "number": 46,
+    "state_catalog_date": "2026-12-08",
+    "state_catalog_title": "GIS Report",
     "title": "State GIS Report Dec 8 2026 • 23541516",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -1223,6 +1317,8 @@
   },
   {
     "number": 47,
+    "state_catalog_date": "2026-12-15",
+    "state_catalog_title": "GIS Report",
     "title": "State GIS Report Dec 15 2026 • 23549939",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -1249,6 +1345,8 @@
   },
   {
     "number": 48,
+    "state_catalog_date": "2026-12-28",
+    "state_catalog_title": "GIS Report",
     "title": "State GIS Report Dec 28 2026 • 23561869",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -1275,6 +1373,8 @@
   },
   {
     "number": 49,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Historical aerial imagery and report • 23456493",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1301,6 +1401,8 @@
   },
   {
     "number": 50,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "September threatened and endangered species report • 23456495",
     "category": "Environment and hydrology",
     "origin": "Fenstermaker for SpaceX",
@@ -1327,6 +1429,8 @@
   },
   {
     "number": 52,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Hydrology and hydraulics • 23456497",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1353,6 +1457,8 @@
   },
   {
     "number": 53,
+    "state_catalog_date": "2026-09-28",
+    "state_catalog_title": "GIS Report",
     "title": "State GIS report • 23458594",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -1379,6 +1485,8 @@
   },
   {
     "number": 54,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461339",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1405,6 +1513,8 @@
   },
   {
     "number": 55,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461340",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1431,6 +1541,8 @@
   },
   {
     "number": 56,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461341",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1457,6 +1569,8 @@
   },
   {
     "number": 57,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461342",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1483,6 +1597,8 @@
   },
   {
     "number": 58,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461343",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1509,6 +1625,8 @@
   },
   {
     "number": 59,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461344",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1535,6 +1653,8 @@
   },
   {
     "number": 60,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461345",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1561,6 +1681,8 @@
   },
   {
     "number": 61,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461346",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1587,6 +1709,8 @@
   },
   {
     "number": 62,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461352",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1613,6 +1737,8 @@
   },
   {
     "number": 63,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461353",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1639,6 +1765,8 @@
   },
   {
     "number": 64,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461355",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1665,6 +1793,8 @@
   },
   {
     "number": 65,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461356",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1691,6 +1821,8 @@
   },
   {
     "number": 66,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461357",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1717,6 +1849,8 @@
   },
   {
     "number": 67,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461358",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1743,6 +1877,8 @@
   },
   {
     "number": 68,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461359",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1769,6 +1905,8 @@
   },
   {
     "number": 69,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461360",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1795,6 +1933,8 @@
   },
   {
     "number": 70,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland sample plots • 23461361",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1821,6 +1961,8 @@
   },
   {
     "number": 71,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461362",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1847,6 +1989,8 @@
   },
   {
     "number": 72,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland inventory • 23461370",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1873,6 +2017,8 @@
   },
   {
     "number": 73,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461371",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1899,6 +2045,8 @@
   },
   {
     "number": 74,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461372",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1925,6 +2073,8 @@
   },
   {
     "number": 75,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland delineation • report or figures • 23461373",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1951,6 +2101,8 @@
   },
   {
     "number": 76,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Other waters • 23461374",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -1977,6 +2129,8 @@
   },
   {
     "number": 77,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Wetland field forms • 23461375",
     "category": "Environment and hydrology",
     "origin": "SpaceX project team",
@@ -2003,6 +2157,8 @@
   },
   {
     "number": 78,
+    "state_catalog_date": "2026-09-29",
+    "state_catalog_title": "GIS Report",
     "title": "State GIS report • 23461389",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -2029,6 +2185,8 @@
   },
   {
     "number": 79,
+    "state_catalog_date": "2026-09-30",
+    "state_catalog_title": "GIS Report",
     "title": "State GIS report • 23462503",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -2055,6 +2213,8 @@
   },
   {
     "number": 81,
+    "state_catalog_date": "2026-10-01",
+    "state_catalog_title": "Application Checklist",
     "title": "Application checklist • 23465458",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -2081,6 +2241,8 @@
   },
   {
     "number": 82,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Aerial map • 23466436",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -2107,6 +2269,8 @@
   },
   {
     "number": 83,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "November overview figures • 23516078",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -2133,6 +2297,8 @@
   },
   {
     "number": 84,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "November impacts table and Gulf wharf drawings • 23516079",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -2159,6 +2325,8 @@
   },
   {
     "number": 85,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "November alternatives figures • part 1 • 23516080",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -2185,6 +2353,8 @@
   },
   {
     "number": 86,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "November alternatives figures • part 2 • 23516081",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -2211,6 +2381,8 @@
   },
   {
     "number": 87,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "November project narrative • 23516082",
     "category": "Project narratives",
     "origin": "SpaceX / DDG",
@@ -2237,6 +2409,8 @@
   },
   {
     "number": 88,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "November inland wharf drawings • 23516083",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -2263,6 +2437,8 @@
   },
   {
     "number": 89,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "November canal dredging drawings • 23516084",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -2289,6 +2465,8 @@
   },
   {
     "number": 90,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "November roadway drawings • 23516085",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -2315,6 +2493,8 @@
   },
   {
     "number": 91,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "DDG response to state review • 23516086",
     "category": "Engineering",
     "origin": "SpaceX / DDG",
@@ -2341,6 +2521,8 @@
   },
   {
     "number": 92,
+    "state_catalog_date": "2026-11-12",
+    "state_catalog_title": "GIS Report",
     "title": "State GIS report • 23518117",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -2367,6 +2549,8 @@
   },
   {
     "number": 93,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Louisiana Cooperative Endeavor Agreement",
     "category": "Executed agreements",
     "origin": "Louisiana and SpaceX",
@@ -2393,6 +2577,8 @@
   },
   {
     "number": 94,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Vermilion Parish PILOT lease • Drive copy",
     "category": "Executed agreements",
     "origin": "Vermilion Parish IDB and SpaceX",
@@ -2419,6 +2605,8 @@
   },
   {
     "number": 95,
+    "state_catalog_date": "2026-11-23",
+    "state_catalog_title": "Request for Information",
     "title": "Louisiana request for information • 23527618",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -2445,6 +2633,8 @@
   },
   {
     "number": 104,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Project Osprey summary",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2471,6 +2661,8 @@
   },
   {
     "number": 105,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Executed - Resolution Authorizing Reinstatement (Vermilion IDB)",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2497,6 +2689,8 @@
   },
   {
     "number": 106,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Executed - Resolution Authorizing Opening of Bank Account",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2523,6 +2717,8 @@
   },
   {
     "number": 107,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Executed - Resolution Approving PILOT (Osprey)",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2549,6 +2745,8 @@
   },
   {
     "number": 108,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Executed - Resolution Authorizing Engagement of Counsel (Vermilion IDB)",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2575,6 +2773,8 @@
   },
   {
     "number": 109,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "2026-07-23 Vermilion Parish IDB Meeting Notice and Agenda",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2601,6 +2801,8 @@
   },
   {
     "number": 110,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Vermilion Parish IDB Minutes - July 23  2026 (APPROVED)",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2627,6 +2829,8 @@
   },
   {
     "number": 111,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "2026-08-25 Vermilion Parish IDB Meeting Notice and Agenda",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2653,6 +2857,8 @@
   },
   {
     "number": 112,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Vermilion Parish IDB Minutes - August 25  2026 (DRAFT)",
     "category": "Industrial Development Board",
     "origin": "Vermilion Parish IDB",
@@ -2679,6 +2885,8 @@
   },
   {
     "number": 126,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "15018 • ExxonMobil mineral rights to SpaceX",
     "category": "Recorded instruments",
     "origin": "ExxonMobil mineral rights to SpaceX",
@@ -2705,6 +2913,8 @@
   },
   {
     "number": 127,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "15019 • ExxonMobil land conveyance to Louisiana",
     "category": "Recorded instruments",
     "origin": "ExxonMobil land conveyance to Louisiana",
@@ -2731,6 +2941,8 @@
   },
   {
     "number": 128,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "15023 • Louisiana sale to SpaceX",
     "category": "Recorded instruments",
     "origin": "Louisiana sale to SpaceX",
@@ -2757,6 +2969,8 @@
   },
   {
     "number": 129,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "15025 • SpaceX conveyance to Vermilion IDB",
     "category": "Recorded instruments",
     "origin": "SpaceX conveyance to Vermilion IDB",
@@ -2783,6 +2997,8 @@
   },
   {
     "number": 130,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "15027 • Notice of PILOT lease",
     "category": "Recorded instruments",
     "origin": "Notice of PILOT lease",
@@ -2809,6 +3025,8 @@
   },
   {
     "number": 131,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "H.3. ULL Lease with RCFI for Wildlife and Coastal Preservation Center",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -2835,6 +3053,8 @@
   },
   {
     "number": 132,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "SpaceX - RCFI - SUBLEASE",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -2861,6 +3081,8 @@
   },
   {
     "number": 133,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Exhibit A - 2pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -2887,6 +3109,8 @@
   },
   {
     "number": 134,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Recognition, Non-Disturbance and Attornment Agreement - Execution - 7pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -2913,6 +3137,8 @@
   },
   {
     "number": 135,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Act of Ratification - 7pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -2939,6 +3165,8 @@
   },
   {
     "number": 136,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Lease - UL to RCF (Pecan Island School) - Fully Executed - 37pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -2965,6 +3193,8 @@
   },
   {
     "number": 137,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Notice of Lease - UL to RCF (Pecan Island School) - Fully Executed - 5pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -2991,6 +3221,8 @@
   },
   {
     "number": 138,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Notice of Sublease - RCFI to SpaceX (Pecan Island School) - Fully Executed - 5pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3017,6 +3249,8 @@
   },
   {
     "number": 139,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Recognition Non-Disturbance and Attornment Agreement - UL, RCF & SpaceX (Pecan Island School) - Fully Executed - 7pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3043,6 +3277,8 @@
   },
   {
     "number": 140,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Sublease - RCFI to SpaceX (Pecan Island School) - Fully Executed - 16pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3069,6 +3305,8 @@
   },
   {
     "number": 141,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Pecan Island Appraisal Report.pdf 8452784 - 146pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3095,6 +3333,8 @@
   },
   {
     "number": 142,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "2025.10.12 ASBrpt PecanIslandAsbestos 254009 - 47pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3121,6 +3361,8 @@
   },
   {
     "number": 144,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Donation from John Properties LLC to ULL Foundation-recorded - 7pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3147,6 +3389,8 @@
   },
   {
     "number": 145,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Donation from UL Foundation to Board of Supervisors-recorded - 3pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3173,6 +3417,8 @@
   },
   {
     "number": 146,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Minutes-August-28-2025 - 17pgs",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3199,6 +3445,8 @@
   },
   {
     "number": 148,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PRR Response Letter 2026-11-25",
     "category": "Pecan Island school",
     "origin": "UL Lafayette records production",
@@ -3225,6 +3473,8 @@
   },
   {
     "number": 149,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Vermilion Parish PILOT lease • Times copy",
     "category": "Executed agreements",
     "origin": "Vermilion Parish IDB and SpaceX",
@@ -3251,6 +3501,8 @@
   },
   {
     "number": 150,
+    "state_catalog_date": "2026-11-16",
+    "state_catalog_title": "GIS Report",
     "title": "State GIS report • 23522013",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3277,6 +3529,8 @@
   },
   {
     "number": 151,
+    "state_catalog_date": "2026-11-17",
+    "state_catalog_title": "Special Consideration/Preliminary Determinations",
     "title": "Special considerations • 23522286",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3303,6 +3557,8 @@
   },
   {
     "number": 152,
+    "state_catalog_date": "2026-11-17",
+    "state_catalog_title": "State/Local Concern Determination",
     "title": "State or local concern • 23522287",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3329,6 +3585,8 @@
   },
   {
     "number": 153,
+    "state_catalog_date": "2026-11-17",
+    "state_catalog_title": "Application Checklist",
     "title": "Application checklist • 23522288",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3355,6 +3613,8 @@
   },
   {
     "number": 154,
+    "state_catalog_date": "2026-11-17",
+    "state_catalog_title": "Acknowledgement",
     "title": "State correspondence to project agent • 23522289",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3381,6 +3641,8 @@
   },
   {
     "number": 156,
+    "state_catalog_date": "2026-11-18",
+    "state_catalog_title": "The Basic Findings and Guideline Conformance Checklist",
     "title": "Basic findings and guideline conformance • 23523839",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3407,6 +3669,8 @@
   },
   {
     "number": 157,
+    "state_catalog_date": "2026-11-18",
+    "state_catalog_title": "Joint Public Notice - Office of Coastal Management",
     "title": "State project review • 23524703",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3433,6 +3697,8 @@
   },
   {
     "number": 158,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Section 106 automated response • 23524714",
     "category": "State review and correspondence",
     "origin": "Louisiana DCRT",
@@ -3459,6 +3725,8 @@
   },
   {
     "number": 160,
+    "state_catalog_date": "2026-11-23",
+    "state_catalog_title": "Letter of Inconsistency",
     "title": "State correspondence to USACE • 23527617",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3485,6 +3753,8 @@
   },
   {
     "number": 161,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "CUPS Application",
     "category": "Application snapshots",
     "origin": "SpaceX / Louisiana CUPS",
@@ -3511,6 +3781,8 @@
   },
   {
     "number": 162,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "CUPS Application2",
     "category": "Application snapshots",
     "origin": "SpaceX / Louisiana CUPS",
@@ -3537,6 +3809,8 @@
   },
   {
     "number": 163,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "CUPS Application3",
     "category": "Application snapshots",
     "origin": "SpaceX / Louisiana CUPS",
@@ -3563,6 +3837,8 @@
   },
   {
     "number": 164,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "CUPS Application4",
     "category": "Application snapshots",
     "origin": "SpaceX / Louisiana CUPS",
@@ -3589,6 +3865,8 @@
   },
   {
     "number": 165,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "Joint application tracker",
     "category": "State review and correspondence",
     "origin": "Louisiana Department of Conservation and Energy",
@@ -3615,6 +3893,8 @@
   },
   {
     "number": 167,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "SpaceX PILOT Lease Agreement Cited Sections",
     "category": "PILOT payments",
     "origin": "Vermilion Parish IDB and SpaceX",
@@ -3623,7 +3903,7 @@
     "filing_date": "",
     "capture_date": "",
     "sonris": "",
-    "host": "Vermilion Parish IDB and SpaceX",
+    "host": "Vermilion Parish Sheriff",
     "id": "SpaceX-PILOT-Lease-Agreement-Cited-Sections.pdf",
     "filename": "SpaceX-PILOT-Lease-Agreement-Cited-Sections.pdf",
     "group": "Sheriff",
@@ -3641,6 +3921,8 @@
   },
   {
     "number": 168,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Infrastructure Payment Statement Vermilion Parish School Board",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3667,6 +3949,8 @@
   },
   {
     "number": 169,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Infrastructure Payment Statement Vermilion Parish Sheriff",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3693,6 +3977,8 @@
   },
   {
     "number": 170,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Infrastructure Payment Statement Police Jury of Vermilion Parish",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3719,6 +4005,8 @@
   },
   {
     "number": 171,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Infrastructure Payment Statement Abbeville Harbor and Terminal District",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3745,6 +4033,8 @@
   },
   {
     "number": 172,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Infrastructure Payment Statement Vermilion Parish Assessor",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3771,6 +4061,8 @@
   },
   {
     "number": 173,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Infrastructure Payment Statement Teche Vermilion Fresh Water District",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3797,6 +4089,8 @@
   },
   {
     "number": 174,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Infrastructure Payment Distribution Summary",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3823,6 +4117,8 @@
   },
   {
     "number": 175,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Interest 2026 11 Statement Vermilion Parish School Board",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3849,6 +4145,8 @@
   },
   {
     "number": 176,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Interest 2026 11 Statement Vermilion Parish Sheriff",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3875,6 +4173,8 @@
   },
   {
     "number": 177,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Interest 2026 11 Statement Police Jury of Vermilion Parish",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3901,6 +4201,8 @@
   },
   {
     "number": 178,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Interest 2026 11 Statement Abbeville Harbor and Terminal District",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3927,6 +4229,8 @@
   },
   {
     "number": 179,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Interest 2026 11 Statement Vermilion Parish Assessor",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3953,6 +4257,8 @@
   },
   {
     "number": 180,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Interest 2026 11 Statement Teche Vermilion Fresh Water District",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -3979,6 +4285,8 @@
   },
   {
     "number": 181,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Interest 2026 11 Distribution Summary",
     "category": "PILOT payments",
     "origin": "Vermilion Parish Sheriff",
@@ -4005,6 +4313,8 @@
   },
   {
     "number": 182,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "PILOT 2026 Bank Statement 2026 11",
     "category": "PILOT payments",
     "origin": "Vermilion Bank & Trust",
@@ -4013,7 +4323,7 @@
     "filing_date": "",
     "capture_date": "",
     "sonris": "",
-    "host": "Vermilion Bank & Trust",
+    "host": "Vermilion Parish Sheriff",
     "id": "PILOT-2026-Bank-Statement-2026-11.pdf",
     "filename": "PILOT-2026-Bank-Statement-2026-11.pdf",
     "group": "Sheriff",
@@ -4031,6 +4341,8 @@
   },
   {
     "number": 183,
+    "state_catalog_date": "",
+    "state_catalog_title": "",
     "title": "SpaceX PILOT IDB Counsel Letter 2026 11 20 with Lease",
     "category": "PILOT payments",
     "origin": "Vermilion Parish IDB",
@@ -4039,7 +4351,7 @@
     "filing_date": "",
     "capture_date": "",
     "sonris": "",
-    "host": "Vermilion Parish IDB",
+    "host": "Vermilion Parish Sheriff",
     "id": "SpaceX-PILOT-IDB-Counsel-Letter-2026-11-20-with-Lease.pdf",
     "filename": "SpaceX-PILOT-IDB-Counsel-Letter-2026-11-20-with-Lease.pdf",
     "group": "Sheriff",

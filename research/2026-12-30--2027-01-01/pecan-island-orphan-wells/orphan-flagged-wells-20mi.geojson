@@ -1,0 +1,3005 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.450846667,
+          29.650799029
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 236248,
+        "WELL_NAME": "13900 RA SUA;LB BROUSSARD ETAL",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "LAC BLANC",
+        "ORG_OPER_NAME": "ORACLE OIL, LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1361340000000,
+        "SURFACE_LAT_DEC_DEG": 29.650799029,
+        "SURFACE_LONG_DEC_DEG": -92.450846667,
+        "MEASURED_DEPTH": 14049,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1361340000000,
+        "miles": 0.321826,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.44514299,
+          29.706519248
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 71557,
+        "WELL_NAME": "LAC 73 RA SU;SL 3050",
+        "WELL_NUM": "008",
+        "FIELD_NAME": "LAC BLANC",
+        "ORG_OPER_NAME": "MISSION RESOURCES CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1553058000000,
+        "SURFACE_LAT_DEC_DEG": 29.706519248,
+        "SURFACE_LONG_DEC_DEG": -92.44514299,
+        "MEASURED_DEPTH": 14670,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1031374800000,
+        "miles": 4.167426,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.494186651,
+          29.721938397
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 231529,
+        "WELL_NAME": "SD RA SUA;SL 22031",
+        "WELL_NUM": "001-ALT",
+        "FIELD_NAME": "LAC BLANC",
+        "ORG_OPER_NAME": "WCC ENERGY GROUP LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "33",
+        "LEGEND_DESC": "SHUT-IN PRODUCTIVE -FUTURE UTILITY  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1621486800000,
+        "SURFACE_LAT_DEC_DEG": 29.721938397,
+        "SURFACE_LONG_DEC_DEG": -92.494186651,
+        "MEASURED_DEPTH": 19000,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1628830800000,
+        "miles": 5.757145,
+        "classification": "STATUS_CONFLICT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.498680638,
+          29.725289455
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 232451,
+        "WELL_NAME": "SD RA SUA;SL 22031",
+        "WELL_NUM": "002",
+        "FIELD_NAME": "LAC BLANC",
+        "ORG_OPER_NAME": "WCC ENERGY GROUP LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "33",
+        "LEGEND_DESC": "SHUT-IN PRODUCTIVE -FUTURE UTILITY  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1621486800000,
+        "SURFACE_LAT_DEC_DEG": 29.725289455,
+        "SURFACE_LONG_DEC_DEG": -92.498680638,
+        "MEASURED_DEPTH": 19620,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1645768800000,
+        "miles": 6.083475,
+        "classification": "STATUS_CONFLICT"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.549945594,
+          29.698023034
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 146620,
+        "WELL_NAME": "DR M O MILLER",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "SUNDANCE OIL CO.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1384927200000,
+        "SURFACE_LAT_DEC_DEG": 29.698023034,
+        "SURFACE_LONG_DEC_DEG": -92.549945594,
+        "MEASURED_DEPTH": 6970,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1384927200000,
+        "miles": 6.808679,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.379041042,
+          29.721320409
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 150325,
+        "WELL_NAME": "WALTER WHITE HEIRS",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, EAST",
+        "ORG_OPER_NAME": "AMALGAMATED BONANZA PETR. LTD.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1463720400000,
+        "SURFACE_LAT_DEC_DEG": 29.721320409,
+        "SURFACE_LONG_DEC_DEG": -92.379041042,
+        "MEASURED_DEPTH": 12238,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 188460000000,
+        "miles": 6.815907,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.36614144,
+          29.71601856
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 60434,
+        "WELL_NAME": "LOUISIANA FUR CORP",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, EAST",
+        "ORG_OPER_NAME": "FRANKFORT OIL COMPANY",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1516428000000,
+        "SURFACE_LAT_DEC_DEG": 29.71601856,
+        "SURFACE_LONG_DEC_DEG": -92.36614144,
+        "MEASURED_DEPTH": 12083,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1516428000000,
+        "miles": 7.092435,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.379842054,
+          29.748217442
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 57246,
+        "WELL_NAME": "FELICIE GASTINAL ET AL",
+        "WELL_NUM": "002",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "J. RAY MCDERMOTT & CO., INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1219208400000,
+        "SURFACE_LAT_DEC_DEG": 29.748217442,
+        "SURFACE_LONG_DEC_DEG": -92.379842054,
+        "MEASURED_DEPTH": 16543,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1219208400000,
+        "miles": 8.286468,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.38004264,
+          29.749618353
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 55970,
+        "WELL_NAME": "FELICIE GASTINEL ET AL",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "J. RAY MCDERMOTT & CO., INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1219208400000,
+        "SURFACE_LAT_DEC_DEG": 29.749618353,
+        "SURFACE_LONG_DEC_DEG": -92.38004264,
+        "MEASURED_DEPTH": 11792,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1219208400000,
+        "miles": 8.362288,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.356241667,
+          29.746117803
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 105735,
+        "WELL_NAME": "B C HEBERT HEIRS",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, EAST",
+        "ORG_OPER_NAME": "ASSOCIATED OIL & GAS EXPL. INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1224478800000,
+        "SURFACE_LAT_DEC_DEG": 29.746117803,
+        "SURFACE_LONG_DEC_DEG": -92.356241667,
+        "MEASURED_DEPTH": 7007,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1224478800000,
+        "miles": 9.007097,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.567459833,
+          29.743604324
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 198181,
+        "WELL_NAME": "VUA;SL 11713",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "ODY OIL CORP.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 782629200000,
+        "SURFACE_LAT_DEC_DEG": 29.743604324,
+        "SURFACE_LONG_DEC_DEG": -92.567459833,
+        "MEASURED_DEPTH": 16500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1549605600000,
+        "miles": 9.589078,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.383240042,
+          29.771417015
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 127072,
+        "WELL_NAME": "B VIGNEAUX ET AL",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "BUTTES GAS & OIL CO.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1219208400000,
+        "SURFACE_LAT_DEC_DEG": 29.771417015,
+        "SURFACE_LONG_DEC_DEG": -92.383240042,
+        "MEASURED_DEPTH": 10767,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1219208400000,
+        "miles": 9.590799,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.276639718,
+          29.615521025
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 88319,
+        "WELL_NAME": "LA FURS G",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "FRESH WATER BAYOU",
+        "ORG_OPER_NAME": "J. P. OWEN ET AL",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1219208400000,
+        "SURFACE_LAT_DEC_DEG": 29.615521025,
+        "SURFACE_LONG_DEC_DEG": -92.276639718,
+        "MEASURED_DEPTH": 15200,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1447999200000,
+        "miles": 10.81862,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.295641558,
+          29.563622414
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 89333,
+        "WELL_NAME": "HUMBLE OIL & REFINING CO",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "DIVERSA, INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1219208400000,
+        "SURFACE_LAT_DEC_DEG": 29.563622414,
+        "SURFACE_LONG_DEC_DEG": -92.295641558,
+        "MEASURED_DEPTH": 13725,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1447912800000,
+        "miles": 11.065868,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.311552575,
+          29.540137906
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 971086,
+        "WELL_NAME": "FRESHWATER SWD",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "BLACK ELK ENERGY OFFSHORE OPERATIONS LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 1466398800000,
+        "SURFACE_LAT_DEC_DEG": 29.540137906,
+        "SURFACE_LONG_DEC_DEG": -92.311552575,
+        "MEASURED_DEPTH": 3700,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1645509600000,
+        "miles": 11.248642,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.260121561,
+          29.682042898
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 163553,
+        "WELL_NAME": "LA FURS INC",
+        "WELL_NUM": "F016",
+        "FIELD_NAME": "FRESH WATER BAYOU, NORTH",
+        "ORG_OPER_NAME": "QUEST EXPLORATION L.L.C.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1476939600000,
+        "SURFACE_LAT_DEC_DEG": 29.682042898,
+        "SURFACE_LONG_DEC_DEG": -92.260121561,
+        "MEASURED_DEPTH": 13705,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1476939600000,
+        "miles": 11.847156,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.560317868,
+          29.790779485
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 198988,
+        "WELL_NAME": "BIG 3-2 RB SUO;SL 11424",
+        "WELL_NUM": "005",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.790779485,
+        "SURFACE_LONG_DEC_DEG": -92.560317868,
+        "MEASURED_DEPTH": 7500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1349845200000,
+        "miles": 11.855262,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.555826772,
+          29.794781349
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 198987,
+        "WELL_NAME": "BIG 3-2 RB SUQ;SL 11424",
+        "WELL_NUM": "004",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.794781349,
+        "SURFACE_LONG_DEC_DEG": -92.555826772,
+        "MEASURED_DEPTH": 7469,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1349931600000,
+        "miles": 11.947328,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.281438704,
+          29.558924199
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 87876,
+        "WELL_NAME": "E A MCILHENNY",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "UNION TEXAS - KILROY ET AL",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1224478800000,
+        "SURFACE_LAT_DEC_DEG": 29.558924199,
+        "SURFACE_LONG_DEC_DEG": -92.281438704,
+        "MEASURED_DEPTH": 13770,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1447999200000,
+        "miles": 11.965147,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.549944102,
+          29.800019696
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 139970,
+        "WELL_NAME": "SL 5674",
+        "WELL_NUM": "002",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.800019696,
+        "SURFACE_LONG_DEC_DEG": -92.549944102,
+        "MEASURED_DEPTH": 11511,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1346734800000,
+        "miles": 12.085338,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.550513886,
+          29.801238193
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 190397,
+        "WELL_NAME": "6450 RA SUA;SL 5674",
+        "WELL_NUM": "005",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.801238193,
+        "SURFACE_LONG_DEC_DEG": -92.550513886,
+        "MEASURED_DEPTH": 7530,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1350018000000,
+        "miles": 12.175589,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.556156592,
+          29.798545839
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 197243,
+        "WELL_NAME": "BIG 3-2 RB SUL;SL 11424",
+        "WELL_NUM": "003",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.798545839,
+        "SURFACE_LONG_DEC_DEG": -92.556156592,
+        "MEASURED_DEPTH": 7500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1349931600000,
+        "miles": 12.180915,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.551069022,
+          29.802806078
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 203113,
+        "WELL_NAME": "6450 RA SUB;SL 5674",
+        "WELL_NUM": "010",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.802806078,
+        "SURFACE_LONG_DEC_DEG": -92.551069022,
+        "MEASURED_DEPTH": 7522,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1347339600000,
+        "miles": 12.286622,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.560001527,
+          29.798400049
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 194493,
+        "WELL_NAME": "BIG 3-2 RB SUK;SL 11424",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.798400049,
+        "SURFACE_LONG_DEC_DEG": -92.560001527,
+        "MEASURED_DEPTH": null,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1409115600000,
+        "miles": 12.290947,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.56894795,
+          29.794928288
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 202332,
+        "WELL_NAME": "BIG 3-2 RB SUM;SL 11151",
+        "WELL_NUM": "004",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.794928288,
+        "SURFACE_LONG_DEC_DEG": -92.56894795,
+        "MEASURED_DEPTH": 9500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1350363600000,
+        "miles": 12.379991,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.558045269,
+          29.801118811
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 139382,
+        "WELL_NAME": "SL 5674",
+        "WELL_NUM": "A-1",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.801118811,
+        "SURFACE_LONG_DEC_DEG": -92.558045269,
+        "MEASURED_DEPTH": 13483,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1411362000000,
+        "miles": 12.391568,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.549553848,
+          29.805262123
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 194492,
+        "WELL_NAME": "6450 RA SUC;SL 5674",
+        "WELL_NUM": "008",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.805262123,
+        "SURFACE_LONG_DEC_DEG": -92.549553848,
+        "MEASURED_DEPTH": 7500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1347426000000,
+        "miles": 12.393233,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.5646631,
+          29.797999003
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 191266,
+        "WELL_NAME": "BIG 3-2 RB SUJ;SL 11151",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.797999003,
+        "SURFACE_LONG_DEC_DEG": -92.5646631,
+        "MEASURED_DEPTH": 9200,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1410843600000,
+        "miles": 12.415743,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.557899812,
+          29.801857175
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 970826,
+        "WELL_NAME": "SL 5674 SWD",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.801857175,
+        "SURFACE_LONG_DEC_DEG": -92.557899812,
+        "MEASURED_DEPTH": 1250,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1411707600000,
+        "miles": 12.431121,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.562092518,
+          29.801006828
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 192067,
+        "WELL_NAME": "SL 5674",
+        "WELL_NUM": "006",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.801006828,
+        "SURFACE_LONG_DEC_DEG": -92.562092518,
+        "MEASURED_DEPTH": 7500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1409806800000,
+        "miles": 12.510019,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.561598048,
+          29.802592718
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 192068,
+        "WELL_NAME": "SL 5674",
+        "WELL_NUM": "007",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.802592718,
+        "SURFACE_LONG_DEC_DEG": -92.561598048,
+        "MEASURED_DEPTH": null,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1347253200000,
+        "miles": 12.588204,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.25433923,
+          29.704616989
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 138279,
+        "WELL_NAME": "HUMBLE FEE",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "FRESH WATER BAYOU, NORTH",
+        "ORG_OPER_NAME": "SAMEDAN OIL CORP. ET AL",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1458450000000,
+        "SURFACE_LAT_DEC_DEG": 29.704616989,
+        "SURFACE_LONG_DEC_DEG": -92.25433923,
+        "MEASURED_DEPTH": 14020,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1458450000000,
+        "miles": 12.592119,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.565172605,
+          29.800964279
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 199481,
+        "WELL_NAME": "SL 5674",
+        "WELL_NUM": "009",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.800964279,
+        "SURFACE_LONG_DEC_DEG": -92.565172605,
+        "MEASURED_DEPTH": 7500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1409029200000,
+        "miles": 12.605051,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.580764614,
+          29.799934622
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 971949,
+        "WELL_NAME": "SL 11151 SWD",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WHITE LAKE, WEST",
+        "ORG_OPER_NAME": "IBERIA OPERATING CORPORATION",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 1043042400000,
+        "SURFACE_LAT_DEC_DEG": 29.799934622,
+        "SURFACE_LONG_DEC_DEG": -92.580764614,
+        "MEASURED_DEPTH": 1600,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1412312400000,
+        "miles": 13.069938,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.271138429,
+          29.541224824
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 90820,
+        "WELL_NAME": "MCILHENNY EST/C/",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "KILROY CO OF TEXAS INC ETAL",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1219208400000,
+        "SURFACE_LAT_DEC_DEG": 29.541224824,
+        "SURFACE_LONG_DEC_DEG": -92.271138429,
+        "MEASURED_DEPTH": 15509,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1447394400000,
+        "miles": 13.139683,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.247536849,
+          29.570643124
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 209765,
+        "WELL_NAME": "E A MCILHENNY",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "ENERGY XXI ONSHORE, LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1237525200000,
+        "SURFACE_LAT_DEC_DEG": 29.570643124,
+        "SURFACE_LONG_DEC_DEG": -92.247536849,
+        "MEASURED_DEPTH": 11920,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1254373200000,
+        "miles": 13.422636,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.224738282,
+          29.587522576
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 76953,
+        "WELL_NAME": "MCILHENNY",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "PETROLEUM, INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1219208400000,
+        "SURFACE_LAT_DEC_DEG": 29.587522576,
+        "SURFACE_LONG_DEC_DEG": -92.224738282,
+        "MEASURED_DEPTH": 12000,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1447653600000,
+        "miles": 14.316653,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.242037392,
+          29.74961536
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 85564,
+        "WELL_NAME": "EUGENIE A GREEN",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "KILROY CO. OF TEXAS, INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1058677200000,
+        "SURFACE_LAT_DEC_DEG": 29.74961536,
+        "SURFACE_LONG_DEC_DEG": -92.242037392,
+        "MEASURED_DEPTH": 1349,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1115442000000,
+        "miles": 14.534591,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.227138325,
+          29.742317229
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 72358,
+        "WELL_NAME": "E A MCILHENNY",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "TIDEWATER OIL COMPANY",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 979970400000,
+        "SURFACE_LAT_DEC_DEG": 29.742317229,
+        "SURFACE_LONG_DEC_DEG": -92.227138325,
+        "MEASURED_DEPTH": 14379,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1115528400000,
+        "miles": 15.093328,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.705649651,
+          29.651926928
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 105208,
+        "WELL_NAME": "SL 4207",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "DEEP LAKE",
+        "ORG_OPER_NAME": "BRITISH-AMERICAN OIL PROD CO",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "28",
+        "LEGEND_DESC": "UNABLE TO LOCATE WELL-NO PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 916812000000,
+        "SURFACE_LAT_DEC_DEG": 29.651926928,
+        "SURFACE_LONG_DEC_DEG": -92.705649651,
+        "MEASURED_DEPTH": 14890,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 923461200000,
+        "miles": 15.163889,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.400168113,
+          29.862251047
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 193676,
+        "WELL_NAME": "VUA;J S BROUSSARD",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "OUTSIDE ISLAND",
+        "ORG_OPER_NAME": "MAP DRILLING COMPANY",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1329717600000,
+        "SURFACE_LAT_DEC_DEG": 29.862251047,
+        "SURFACE_LONG_DEC_DEG": -92.400168113,
+        "MEASURED_DEPTH": 11750,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1329717600000,
+        "miles": 15.235048,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.710249822,
+          29.643925478
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 66929,
+        "WELL_NAME": "STATE LEASE 2443",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "DEEP LAKE",
+        "ORG_OPER_NAME": "PANOTECH EXPLORATION CORP.",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 914133600000,
+        "SURFACE_LAT_DEC_DEG": 29.643925478,
+        "SURFACE_LONG_DEC_DEG": -92.710249822,
+        "MEASURED_DEPTH": 15256,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 914133600000,
+        "miles": 15.437393,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.219338305,
+          29.750416437
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 115566,
+        "WELL_NAME": "SL 4375",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "BUCK POINT",
+        "ORG_OPER_NAME": "J.P. OWEN - WHITESTONE PETR.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 977292000000,
+        "SURFACE_LAT_DEC_DEG": 29.750416437,
+        "SURFACE_LONG_DEC_DEG": -92.219338305,
+        "MEASURED_DEPTH": 16010,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1115701200000,
+        "miles": 15.761648,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.679568612,
+          29.763520511
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 206838,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "041",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.763520511,
+        "SURFACE_LONG_DEC_DEG": -92.679568612,
+        "MEASURED_DEPTH": 16000,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1540011600000,
+        "miles": 15.805824,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.259937316,
+          29.803715014
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 78842,
+        "WELL_NAME": "BROUSSARD LD CO",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "ESTHER, SOUTHWEST",
+        "ORG_OPER_NAME": "WM. T. BURTON INDUSTRIES, INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1232431200000,
+        "SURFACE_LAT_DEC_DEG": 29.803715014,
+        "SURFACE_LONG_DEC_DEG": -92.259937316,
+        "MEASURED_DEPTH": 13054,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1232431200000,
+        "miles": 15.883459,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.259936939,
+          29.804014766
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 80403,
+        "WELL_NAME": "BROUSSARD LAND COMPANY",
+        "WELL_NUM": "002",
+        "FIELD_NAME": "ESTHER, SOUTHWEST",
+        "ORG_OPER_NAME": "WM. T. BURTON INDUSTRIES, INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1232431200000,
+        "SURFACE_LAT_DEC_DEG": 29.804014766,
+        "SURFACE_LONG_DEC_DEG": -92.259936939,
+        "MEASURED_DEPTH": 13120,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1232431200000,
+        "miles": 15.897624,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.68346845,
+          29.762650008
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 168389,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "035",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.762650008,
+        "SURFACE_LONG_DEC_DEG": -92.68346845,
+        "MEASURED_DEPTH": 14360,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1540184400000,
+        "miles": 15.977226,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.684753699,
+          29.762361799
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 161239,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "033-D",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.762361799,
+        "SURFACE_LONG_DEC_DEG": -92.684753699,
+        "MEASURED_DEPTH": 13180,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1540357200000,
+        "miles": 16.034066,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.684753699,
+          29.762361799
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 159879,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "033",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.762361799,
+        "SURFACE_LONG_DEC_DEG": -92.684753699,
+        "MEASURED_DEPTH": 13180,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1540357200000,
+        "miles": 16.034066,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.688678332,
+          29.758911306
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 191392,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "037",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.758911306,
+        "SURFACE_LONG_DEC_DEG": -92.688678332,
+        "MEASURED_DEPTH": 14950,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1537592400000,
+        "miles": 16.122763,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.722051235,
+          29.612026418
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 64133,
+        "WELL_NAME": "STATE LEASE 2443",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LK CHARLES DIST",
+        "ORG_OPER_NAME": "MONTEREY OIL CO.",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "29",
+        "LEGEND_DESC": "DRY AND PLUGGED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 937803600000,
+        "SURFACE_LAT_DEC_DEG": 29.612026418,
+        "SURFACE_LONG_DEC_DEG": -92.722051235,
+        "MEASURED_DEPTH": 15214,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1695877200000,
+        "miles": 16.323343,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.209136238,
+          29.760414993
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 68186,
+        "WELL_NAME": "LOUISIANA FURS A",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "ARKANSAS FUEL OIL CO",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1058677200000,
+        "SURFACE_LAT_DEC_DEG": 29.760414993,
+        "SURFACE_LONG_DEC_DEG": -92.209136238,
+        "MEASURED_DEPTH": 13501,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1117342800000,
+        "miles": 16.62401,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.690030985,
+          29.77914072
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 246998,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "057",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.77914072,
+        "SURFACE_LONG_DEC_DEG": -92.690030985,
+        "MEASURED_DEPTH": 13310,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1535518800000,
+        "miles": 16.907044,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.690136323,
+          29.77900488
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 247271,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "057-D",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.77900488,
+        "SURFACE_LONG_DEC_DEG": -92.690136323,
+        "MEASURED_DEPTH": 13310,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1535518800000,
+        "miles": 16.907286,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.702881168,
+          29.765856638
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 207674,
+        "WELL_NAME": "BIG 3-3 RA VUE;MIAMI CORP",
+        "WELL_NUM": "043",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.765856638,
+        "SURFACE_LONG_DEC_DEG": -92.702881168,
+        "MEASURED_DEPTH": 9685,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1538888400000,
+        "miles": 17.100438,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.702881168,
+          29.765856638
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 207675,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "043-D",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.765856638,
+        "SURFACE_LONG_DEC_DEG": -92.702881168,
+        "MEASURED_DEPTH": 9500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1538888400000,
+        "miles": 17.100438,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.703008536,
+          29.765720557
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 215074,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "048",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.765720557,
+        "SURFACE_LONG_DEC_DEG": -92.703008536,
+        "MEASURED_DEPTH": 12103,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1538888400000,
+        "miles": 17.102619,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.692545762,
+          29.781622832
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 215465,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "049",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.781622832,
+        "SURFACE_LONG_DEC_DEG": -92.692545762,
+        "MEASURED_DEPTH": 10850,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1535518800000,
+        "miles": 17.126752,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.361199808,
+          29.882446218
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 232152,
+        "WELL_NAME": "TRAHAN RA SUA;JG GUIDRY ETAL28",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "OUTSIDE ISLAND",
+        "ORG_OPER_NAME": "THE SOUTHERN LOUISIANA EXPL. COMPANY LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1784523600000,
+        "SURFACE_LAT_DEC_DEG": 29.882446218,
+        "SURFACE_LONG_DEC_DEG": -92.361199808,
+        "MEASURED_DEPTH": 16650,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1784523600000,
+        "miles": 17.203478,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.199937577,
+          29.764215896
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 73379,
+        "WELL_NAME": "LA FURS CORP",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "WILDCAT-SO LA LAFAYETTE DIST",
+        "ORG_OPER_NAME": "RIVERSIDE OIL COMPANY",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1064034000000,
+        "SURFACE_LAT_DEC_DEG": 29.764215896,
+        "SURFACE_LONG_DEC_DEG": -92.199937577,
+        "MEASURED_DEPTH": 13355,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1114578000000,
+        "miles": 17.234394,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.359979738,
+          29.882560236
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 973757,
+        "WELL_NAME": "J G GUIDRY ET AL SWD",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "OUTSIDE ISLAND",
+        "ORG_OPER_NAME": "THE SOUTHERN LOUISIANA EXPL. COMPANY LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "26",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-INJECTION AND MINING  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 1784523600000,
+        "SURFACE_LAT_DEC_DEG": 29.882560236,
+        "SURFACE_LONG_DEC_DEG": -92.359979738,
+        "MEASURED_DEPTH": 5000,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1784523600000,
+        "miles": 17.234537,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.707558717,
+          29.765161573
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 206283,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "039",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.765161573,
+        "SURFACE_LONG_DEC_DEG": -92.707558717,
+        "MEASURED_DEPTH": 9482,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1535432400000,
+        "miles": 17.324236,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.707558717,
+          29.765161573
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 206284,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "039-D",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.765161573,
+        "SURFACE_LONG_DEC_DEG": -92.707558717,
+        "MEASURED_DEPTH": 9482,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1535432400000,
+        "miles": 17.324236,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.710153741,
+          29.761339307
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 207646,
+        "WELL_NAME": "MIAMI CORPORATION SWD",
+        "WELL_NUM": "042",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.761339307,
+        "SURFACE_LONG_DEC_DEG": -92.710153741,
+        "MEASURED_DEPTH": 9600,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1535432400000,
+        "miles": 17.339565,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.710153741,
+          29.761339307
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 207647,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "042-D",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.761339307,
+        "SURFACE_LONG_DEC_DEG": -92.710153741,
+        "MEASURED_DEPTH": null,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1535432400000,
+        "miles": 17.339565,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.710710223,
+          29.761237226
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 165497,
+        "WELL_NAME": "MIAMI CORPORATION SWD",
+        "WELL_NUM": "034",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.761237226,
+        "SURFACE_LONG_DEC_DEG": -92.710710223,
+        "MEASURED_DEPTH": 9400,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1540530000000,
+        "miles": 17.366063,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.710710223,
+          29.761237226
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 168038,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "034-D",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.761237226,
+        "SURFACE_LONG_DEC_DEG": -92.710710223,
+        "MEASURED_DEPTH": 9400,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1540530000000,
+        "miles": 17.366063,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.71423902,
+          29.756580064
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 161366,
+        "WELL_NAME": "MIAMI CORPORATION T",
+        "WELL_NUM": "001-D",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.756580064,
+        "SURFACE_LONG_DEC_DEG": -92.71423902,
+        "MEASURED_DEPTH": 15500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1539752400000,
+        "miles": 17.412323,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.714249044,
+          29.75662121
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 159264,
+        "WELL_NAME": "VUA;MIAMI CORP T",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.75662121,
+        "SURFACE_LONG_DEC_DEG": -92.714249044,
+        "MEASURED_DEPTH": 15500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1539752400000,
+        "miles": 17.414102,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.186237751,
+          29.748116203
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 71983,
+        "WELL_NAME": "LA FURS CORPORATION",
+        "WELL_NUM": "001-A",
+        "FIELD_NAME": "BUCK POINT",
+        "ORG_OPER_NAME": "SPARTAN DRILLING COMPANY",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 977292000000,
+        "SURFACE_LAT_DEC_DEG": 29.748116203,
+        "SURFACE_LONG_DEC_DEG": -92.186237751,
+        "MEASURED_DEPTH": 13654,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1114491600000,
+        "miles": 17.489785,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.714174584,
+          29.76582655
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 207723,
+        "WELL_NAME": "MIAMI CORPORATION SWD",
+        "WELL_NUM": "044",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.76582655,
+        "SURFACE_LONG_DEC_DEG": -92.714174584,
+        "MEASURED_DEPTH": 7680,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1536814800000,
+        "miles": 17.696382,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.722164452,
+          29.761702528
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 218441,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "055",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "APACHE CORPORATION",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.761702528,
+        "SURFACE_LONG_DEC_DEG": -92.722164452,
+        "MEASURED_DEPTH": 13720,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1535518800000,
+        "miles": 17.994713,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.722320113,
+          29.761563379
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 217331,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "053",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.761563379,
+        "SURFACE_LONG_DEC_DEG": -92.722320113,
+        "MEASURED_DEPTH": 13480,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1537246800000,
+        "miles": 17.998859,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.722320113,
+          29.761563379
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 217698,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "053-D",
+        "FIELD_NAME": "PECAN LAKE, SOUTH",
+        "ORG_OPER_NAME": "SHORELINE SOUTHEAST LLC",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.761563379,
+        "SURFACE_LONG_DEC_DEG": -92.722320113,
+        "MEASURED_DEPTH": 13600,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1537246800000,
+        "miles": 17.998859,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.175061131,
+          29.745655455
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 76841,
+        "WELL_NAME": "LOUISIANA FURS CORPORATION",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "BUCK POINT",
+        "ORG_OPER_NAME": "TRICE PRODUCTION COMPANY",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 977292000000,
+        "SURFACE_LAT_DEC_DEG": 29.745655455,
+        "SURFACE_LONG_DEC_DEG": -92.175061131,
+        "MEASURED_DEPTH": 13598,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1114318800000,
+        "miles": 18.041302,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.16453663,
+          29.735517212
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 118910,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "005",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.735517212,
+        "SURFACE_LONG_DEC_DEG": -92.16453663,
+        "MEASURED_DEPTH": 16200,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 884757600000,
+        "miles": 18.382332,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.16453663,
+          29.735517212
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 122206,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "005-D",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.735517212,
+        "SURFACE_LONG_DEC_DEG": -92.16453663,
+        "MEASURED_DEPTH": 16200,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 884757600000,
+        "miles": 18.382332,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.160836208,
+          29.728517102
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 111538,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "004",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.728517102,
+        "SURFACE_LONG_DEC_DEG": -92.160836208,
+        "MEASURED_DEPTH": 16500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 886744800000,
+        "miles": 18.438247,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.164234492,
+          29.738216845
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 126484,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "007",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.738216845,
+        "SURFACE_LONG_DEC_DEG": -92.164234492,
+        "MEASURED_DEPTH": 15870,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 885362400000,
+        "miles": 18.462318,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.164234492,
+          29.738216845
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 139716,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "007-D",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.738216845,
+        "SURFACE_LONG_DEC_DEG": -92.164234492,
+        "MEASURED_DEPTH": 15870,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 885362400000,
+        "miles": 18.462318,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.167026867,
+          29.751140562
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 230531,
+        "WELL_NAME": "VUA;SL 16995",
+        "WELL_NUM": "002",
+        "FIELD_NAME": "INTRACOASTAL CITY",
+        "ORG_OPER_NAME": "BISON ENERGY PARTNERS, LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.751140562,
+        "SURFACE_LONG_DEC_DEG": -92.167026867,
+        "MEASURED_DEPTH": 12500,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1737352800000,
+        "miles": 18.631551,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.166831989,
+          29.751202297
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 231777,
+        "WELL_NAME": "VUA;SL 16995",
+        "WELL_NUM": "003",
+        "FIELD_NAME": "INTRACOASTAL CITY",
+        "ORG_OPER_NAME": "BISON ENERGY PARTNERS, LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.751202297,
+        "SURFACE_LONG_DEC_DEG": -92.166831989,
+        "MEASURED_DEPTH": 14277,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1737352800000,
+        "miles": 18.643982,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.166831989,
+          29.751202297
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 232537,
+        "WELL_NAME": "VUA;SL 16995",
+        "WELL_NUM": "003-D",
+        "FIELD_NAME": "INTRACOASTAL CITY",
+        "ORG_OPER_NAME": "BISON ENERGY PARTNERS, LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.751202297,
+        "SURFACE_LONG_DEC_DEG": -92.166831989,
+        "MEASURED_DEPTH": 14277,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1737352800000,
+        "miles": 18.643982,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.159435546,
+          29.734416351
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 88823,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.734416351,
+        "SURFACE_LONG_DEC_DEG": -92.159435546,
+        "MEASURED_DEPTH": 16510,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 886485600000,
+        "miles": 18.646393,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.16809069,
+          29.755132309
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 236553,
+        "WELL_NAME": "SL 16995 SWD",
+        "WELL_NUM": "004",
+        "FIELD_NAME": "INTRACOASTAL CITY",
+        "ORG_OPER_NAME": "BISON ENERGY PARTNERS, LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "26",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-INJECTION AND MINING  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.755132309,
+        "SURFACE_LONG_DEC_DEG": -92.16809069,
+        "MEASURED_DEPTH": 13745,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1737352800000,
+        "miles": 18.68138,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.160135772,
+          29.738316916
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 127745,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "008",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.738316916,
+        "SURFACE_LONG_DEC_DEG": -92.160135772,
+        "MEASURED_DEPTH": 16106,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 885880800000,
+        "miles": 18.695944,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.155535496,
+          29.732216053
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 91645,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "002",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.732216053,
+        "SURFACE_LONG_DEC_DEG": -92.155535496,
+        "MEASURED_DEPTH": 16302,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 887695200000,
+        "miles": 18.819753,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.155535496,
+          29.732216053
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 93502,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "002D",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.732216053,
+        "SURFACE_LONG_DEC_DEG": -92.155535496,
+        "MEASURED_DEPTH": 16302,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 887695200000,
+        "miles": 18.819753,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.164113391,
+          29.754376484
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 228882,
+        "WELL_NAME": "OPERC 1-2 RA SUA;EXXONMOBIL A",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "INTRACOASTAL CITY",
+        "ORG_OPER_NAME": "BISON ENERGY PARTNERS, LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.754376484,
+        "SURFACE_LONG_DEC_DEG": -92.164113391,
+        "MEASURED_DEPTH": 16320,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1737352800000,
+        "miles": 18.879657,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.164113459,
+          29.754384733
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 229486,
+        "WELL_NAME": "SL 16995",
+        "WELL_NUM": "001-D",
+        "FIELD_NAME": "INTRACOASTAL CITY",
+        "ORG_OPER_NAME": "BISON ENERGY PARTNERS, LLC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1497934800000,
+        "SURFACE_LAT_DEC_DEG": 29.754384733,
+        "SURFACE_LONG_DEC_DEG": -92.164113459,
+        "MEASURED_DEPTH": 14388,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1737352800000,
+        "miles": 18.879877,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.752050214,
+          29.737424582
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 48614,
+        "WELL_NAME": "MIAMI CORP B",
+        "WELL_NUM": "003",
+        "FIELD_NAME": "LITTLE PECAN LAKE",
+        "ORG_OPER_NAME": "INACTIVE OPERATOR",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 906267600000,
+        "SURFACE_LAT_DEC_DEG": 29.737424582,
+        "SURFACE_LONG_DEC_DEG": -92.752050214,
+        "MEASURED_DEPTH": 12356,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 28015200000,
+        "miles": 19.003797,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.151335266,
+          29.734516464
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 93289,
+        "WELL_NAME": "SL 3636",
+        "WELL_NUM": "003",
+        "FIELD_NAME": "BUCK POINT, EAST",
+        "ORG_OPER_NAME": "MARK'G & MGMT CONSULTANTS, INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 759045600000,
+        "SURFACE_LAT_DEC_DEG": 29.734516464,
+        "SURFACE_LONG_DEC_DEG": -92.151335266,
+        "MEASURED_DEPTH": 17666,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 887781600000,
+        "miles": 19.10898,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.704925744,
+          29.819489426
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 173288,
+        "WELL_NAME": "MIAMI CORPORATION",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "PECAN LAKE",
+        "ORG_OPER_NAME": "K-B EXPLORATION COMPANY",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 908859600000,
+        "SURFACE_LAT_DEC_DEG": 29.819489426,
+        "SURFACE_LONG_DEC_DEG": -92.704925744,
+        "MEASURED_DEPTH": null,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 908859600000,
+        "miles": 19.255919,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.76044978,
+          29.730023832
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 94281,
+        "WELL_NAME": "MIAMI CORP. IR/AB",
+        "WELL_NUM": "004",
+        "FIELD_NAME": "LITTLE PECAN LAKE",
+        "ORG_OPER_NAME": "AMOCO PRODUCTION COMPANY",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 906267600000,
+        "SURFACE_LAT_DEC_DEG": 29.730023832,
+        "SURFACE_LONG_DEC_DEG": -92.76044978,
+        "MEASURED_DEPTH": 14888,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 525675600000,
+        "miles": 19.322397,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.15463388,
+          29.754815493
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 72605,
+        "WELL_NAME": "13600' SUA;W J KUEHLING",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "INTRACOASTAL CITY",
+        "ORG_OPER_NAME": "ROY M. HUFFINGTON, INC.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1056085200000,
+        "SURFACE_LAT_DEC_DEG": 29.754815493,
+        "SURFACE_LONG_DEC_DEG": -92.15463388,
+        "MEASURED_DEPTH": 13834,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 101714400000,
+        "miles": 19.415388,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.156836321,
+          29.760114712
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 155374,
+        "WELL_NAME": "W J KUEHLING",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "INTRACOASTAL CITY",
+        "ORG_OPER_NAME": "GRAHAM ROYALTY, LTD.",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1056085200000,
+        "SURFACE_LAT_DEC_DEG": 29.760114712,
+        "SURFACE_LONG_DEC_DEG": -92.156836321,
+        "MEASURED_DEPTH": 13658,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 667375200000,
+        "miles": 19.437848,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.749274465,
+          29.768830446
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 165370,
+        "WELL_NAME": "M 17 RA SUA;CUTLER",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "TWIN ISLAND",
+        "ORG_OPER_NAME": "OPMI OPERATING COMPANY",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "23",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-ENG  OIL",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1024549200000,
+        "SURFACE_LAT_DEC_DEG": 29.768830446,
+        "SURFACE_LONG_DEC_DEG": -92.749274465,
+        "MEASURED_DEPTH": 11810,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1024549200000,
+        "miles": 19.673233,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.499443997,
+          29.93031293
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 58892,
+        "WELL_NAME": "A M GILMORE SWD",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "FLORENCE",
+        "ORG_OPER_NAME": "SAM JONES & ASSOC PROD DIV INC",
+        "PARISH_NAME": "VERMILION",
+        "WELL_STATUS_CODE": "26",
+        "LEGEND_DESC": "ACT 404 ORPHAN WELL-INJECTION AND MINING  NO PRODUCT SPECIFIED",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "26",
+        "ORPHAN_STATUS_DATE": 958798800000,
+        "SURFACE_LAT_DEC_DEG": 29.93031293,
+        "SURFACE_LONG_DEC_DEG": -92.499443997,
+        "MEASURED_DEPTH": 11768,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 958798800000,
+        "miles": 19.797247,
+        "classification": "CURRENT_ORPHAN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.750599869,
+          29.771156502
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 168327,
+        "WELL_NAME": "M 16 RA SUA;CUTLER",
+        "WELL_NUM": "003",
+        "FIELD_NAME": "TWIN ISLAND",
+        "ORG_OPER_NAME": "OPMI OPERATING COMPANY",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 1024549200000,
+        "SURFACE_LAT_DEC_DEG": 29.771156502,
+        "SURFACE_LONG_DEC_DEG": -92.750599869,
+        "MEASURED_DEPTH": 11800,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 1284008400000,
+        "miles": 19.814184,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.768648964,
+          29.737524823
+        ]
+      },
+      "properties": {
+        "WELL_SERIAL_NUM": 76866,
+        "WELL_NAME": "MIAMI CORPORATION I R AA",
+        "WELL_NUM": "001",
+        "FIELD_NAME": "LITTLE PECAN LAKE",
+        "ORG_OPER_NAME": "INACTIVE OPERATOR",
+        "PARISH_NAME": "CAMERON",
+        "WELL_STATUS_CODE": "30",
+        "LEGEND_DESC": "PLUGGED AND ABANDONED  GAS",
+        "ORPHANED_FLAG": "Y",
+        "ORPHAN_STATUS_CODE": "23",
+        "ORPHAN_STATUS_DATE": 906267600000,
+        "SURFACE_LAT_DEC_DEG": 29.737524823,
+        "SURFACE_LONG_DEC_DEG": -92.768648964,
+        "MEASURED_DEPTH": 16230,
+        "INSPECTION_DATE": null,
+        "WELL_STATUS_DATE": 7279200000,
+        "miles": 19.949087,
+        "classification": "OTHER_HISTORICAL_ORPHAN_FLAG"
+      }
+    }
+  ]
+}

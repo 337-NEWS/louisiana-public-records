@@ -2,6 +2,10 @@
 
 Browse by subject below or use the [knowledge indexes](indexes/README.md) for cross-agency project, entity, topic, and infrastructure navigation. Each collection remains under its source/custodian. Company publications are labeled separately.
 
+## Original research datasets
+
+- [337.NEWS research archive](research/README.md) — original datasets and labeled published-table extracts, with methods and source references.
+
 ## Housing and homelessness
 
 - [Mid-City Commerce — cross-agency source inventory](indexes/projects/mid-city-commerce.md)

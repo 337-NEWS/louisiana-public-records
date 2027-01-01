@@ -1,5 +1,7 @@
 # Calcasieu's utility assistance program spent $2.12 million in 2025. How much went to residents?
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 [Published article](https://337.news/calcasieu-liheap-utility-assistance-spending-application-process/). Extracts from the tables and figures published by 337.NEWS, archived January 1, 2027. These are not the underlying full source datasets; exact integer and dollar amounts are written without display punctuation; other labels and units are retained.
 
 2024 actual category amounts are from annual budget printed pages 140–141; 2025 audited total from printed page 168 does not separate direct services. 2025 projection, proposed 2026 budget, and 2027 federal allocation are not actuals. Parish expense categories differ from federal planning/administration classification. Household counts may overlap. No inferred 2025 direct-benefit share.

@@ -17,6 +17,10 @@ To download a record without navigating GitHub, start with the [public topic gui
 
 The canonical files remain under `federal/`, `state/`, `parish/`, `municipal/`, and `courts/` by source or custodian. `other-public-documents/` holds identified company, project, and other public publications; collection READMEs distinguish these from agency records.
 
+## Data licensing
+
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](research/LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 ## Use and contribute
 
 Read documents in context: applications, public notices, draft permits, party filings, rulings, final orders, and company statements serve different purposes. Some archived copies are redacted for publication, and some productions or dockets are partial. Collection READMEs disclose those limits.

@@ -4,6 +4,10 @@
 
 This repository preserves source material for public inspection. [337.NEWS](https://337.news) reporting and analysis are separate publications. Inclusion does not verify every claim in a document.
 
+## Research dataset licensing
+
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](research/LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 ## Provenance and source integrity
 
 Collection READMEs identify the custodian, source, acquisition route, dates, and docket or request numbers where established. A document may be an official agency record, a party's filing, a company publication, a third-party article or data presentation, or a print of a public webpage. Those classes must remain distinct. "Archived without alteration" means the supplied source file's contents were not edited when added to the archive; neutral archive filenames and Markdown descriptions may be added around it. Where provenance is incomplete, the README says so.

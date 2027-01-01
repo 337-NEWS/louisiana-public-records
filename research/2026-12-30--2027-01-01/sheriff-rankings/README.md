@@ -1,4 +1,6 @@
 # Louisiana sheriff’s office rankings — FY2025
+
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
 [Published reporting](https://337.news/louisiana-law-enforcement-agencies-calcasieu-spending/).
 
 - [Original workbook](louisiana-sheriff-office-rankings-2025.xlsx): 64 parish rows, 63 with verified governmental-fund spending, staffing (reported full-time sworn/civilian), land area and 2025 population, audit control numbers and notes. Orleans financial rank is withheld; roster-based staffing is provisional. Winn's spending includes large correctional-center pass-through expenditures.

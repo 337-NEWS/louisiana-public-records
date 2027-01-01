@@ -1,4 +1,6 @@
 # Pecan Island orphan-well GIS screening
+
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
 Retrieved January 1, 2027. Source: Louisiana DCE SONRIS public ArcGIS Oil/Gas Wells layer: https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0
 
 Public query endpoint: https://sonris-gis.dnr.la.gov/arcgis/rest/services/DNRSvc/OC/MapServer/0/query

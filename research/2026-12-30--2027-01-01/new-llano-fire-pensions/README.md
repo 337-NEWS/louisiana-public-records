@@ -1,5 +1,7 @@
 # New Llano’s Firefighter Pension Contributions Fell 35%. What Happened?
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 [Published article](https://337.news/new-llano-firefighter-pension-contributions/). Extracts from the tables and figures published by 337.NEWS, archived January 1, 2027. These are not the underlying full source datasets; exact integer and dollar amounts are written without display punctuation; other labels and units are retained.
 
 Employer contribution totals are from the FRS audited employer allocation reports. Differences do not establish participation counts, payroll coverage, or unlawful withholding.

@@ -1,5 +1,7 @@
 # Louisiana Economic Development payments to nongovernmental entities, FY2022–2025
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 Source: [Louisiana Legislative Auditor informational report, issued October 7, 2026](https://app.lla.state.la.us/PublicReports.nsf/0/6EBD36029966842A86258E89006900B9/$FILE/0000BEB2A.pdf), physical PDF pp. 150–161 (printed pp. 146–157).
 
 - The full CSV has 115 row records, not necessarily 115 unique entities. Extraction used PDF table cells; the split name of Southeastern Louisiana University Foundation was joined across pp. 158–159. Blank/dash amounts were treated as zero. Every row's four-year amounts reconcile to its reported total; all columns reconcile exactly to the report's LED totals: $10,934,677; $11,195,258; $13,490,591; $48,821,710; $84,442,236 combined.

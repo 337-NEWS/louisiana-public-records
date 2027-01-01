@@ -1,5 +1,7 @@
 # Calcasieu, Lafayette and Caddo sheriff operations — FY2021–2025
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 [Published article](https://337.news/calcasieu-sheriff-spending-lafayette-caddo-audit/).
 
 - [Original three-parish comparison](cpso-lafayette-caddo-fy2021-2025-audit-comparison.csv) — use this for the published comparison.

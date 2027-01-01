@@ -1,5 +1,7 @@
 # Louisiana's Real Estate Commission Has $11.4 Million in Cash. Several of Its Fines Just Increased.
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 [Published article](https://337.news/louisiana-real-estate-commission-cash-fine-increases-2027/). Extracts from the tables and figures published by 337.NEWS, archived January 1, 2027. These are not the underlying full source datasets; exact integer and dollar amounts are written without display punctuation; other labels and units are retained.
 
 Fine schedule comparison covers selected violations only, first citations; cash and equivalents are balance-sheet figures, not fine revenue. See the separate statewide licensing-board datasets linked in the index.

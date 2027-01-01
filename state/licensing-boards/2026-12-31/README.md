@@ -1,4 +1,6 @@
 # Louisiana licensing board enforcement revenue: first statewide evidence screen
+
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../../research/LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
 **As of December 31, 2026.** Prepared for 337.NEWS. This is an independent financial-record review, not a formal audit opinion.
 
 ## Main finding

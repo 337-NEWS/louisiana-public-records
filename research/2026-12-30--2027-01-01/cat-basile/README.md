@@ -1,5 +1,7 @@
 # Calcasieu's Anti-Drug Task Force Is Sitting on $5.26 Million. It Spent $536,419 Last Year.
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 [Published article](https://337.news/calcasieu-cat-team-budget-reserves-basile-police-comparison/). Extracts from the tables and figures published by 337.NEWS, archived January 1, 2027. These are not the underlying full source datasets; exact integer and dollar amounts are written without display punctuation; other labels and units are retained.
 
 CAT excludes member-provided regular personnel, equipment and certain other costs. Basile police is a municipal function; its town-wide fund balance is a different scope. Current operating expenditures exclude capital; accrual expenses are not governmental-fund expenditures. The source was not independently re-audited for this archive; Basile FY2025 source failed to reopen during the original draft preparation.

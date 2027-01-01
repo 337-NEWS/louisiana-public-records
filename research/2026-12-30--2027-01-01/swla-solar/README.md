@@ -1,5 +1,7 @@
 # Southwest Louisiana Is Being Promised Cheap Solar Power. Who Pays for Everything Else?
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 [Published article](https://337.news/southwest-louisiana-solar-power-true-cost/). Extracts from the tables and figures published by 337.NEWS, archived January 1, 2027. These are not the underlying full source datasets; exact integer and dollar amounts are written without display punctuation; other labels and units are retained.
 
 Generation cost benchmarks are not retail bills or delivered costs. Interconnection values are estimates from an agreement, not verified final costs or a ratepayer cost allocation.

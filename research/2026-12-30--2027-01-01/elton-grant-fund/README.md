@@ -1,5 +1,7 @@
 # Elton’s Gaming Grant Fund Fell by $1.08 Million in One Year. Its Latest Audit Identifies 10 Financial Problems.
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 [Published article](https://337.news/elton-gaming-grant-fund-decline-2024-audit/). Extracts from the tables and figures published by 337.NEWS, archived January 1, 2027. These are not the underlying full source datasets; exact integer and dollar amounts are written without display punctuation; other labels and units are retained.
 
 The grant fund is one municipal fund. Transfers do not automatically represent losses or wrongdoing; the table is an accounting reconciliation from the published story.

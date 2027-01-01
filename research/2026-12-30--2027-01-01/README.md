@@ -1,5 +1,7 @@
 # Research datasets: December 30, 2026 – January 1, 2027
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 337.NEWS original research files and clearly labeled transcriptions of data published in reporting during this period. Original files are preserved byte-for-byte; new CSV extracts use the published numbers, not an independent re-audit or a reconstruction of unavailable raw data. Source and scope notes are included with each collection.
 
 ## Newly archived collections

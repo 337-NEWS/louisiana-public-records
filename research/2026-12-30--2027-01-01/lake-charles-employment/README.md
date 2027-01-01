@@ -1,5 +1,7 @@
 # Lake Charles Added 1,100 Payroll Jobs. Why Were 975 Fewer Residents Working?
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 [Published article](https://337.news/lake-charles-payroll-jobs-employed-residents-november-2026/). Extracts from the tables and figures published by 337.NEWS, archived January 1, 2027. These are not the underlying full source datasets; exact integer and dollar amounts are written without display punctuation; other labels and units are retained.
 
 November 2026 BLS data are preliminary, not seasonally adjusted; payroll counts are rounded and resident employment = labor force minus unemployed. Metro comprises Calcasieu, Cameron and Jefferson Davis. State components are Census Vintage 2026; parish population is Vintage 2025. ICE totals are administrative arrest episodes and detention exits classified as deportations, recorded apprehension metro, not unique persons, residence, or the same cohort; data end August 6, 2026, and are not additive with Census net migration. June QCEW workplace jobs and Louisiana Works resident figures use different coverage; weekly wage is USD, not typical resident income. See the article for details and source links. Do not infer causality or exact commuting counts.

@@ -1,5 +1,7 @@
 # Calcasieu criminal justice spending — FY2025 audit comparison
 
+**Dataset license:** 337.NEWS's original contributions to the identified datasets are licensed under [CC BY 4.0](../../../../research/LICENSE.md); see the scope, exclusions, and attribution guidance. Underlying public records and third-party materials are not relicensed.
+
 Original extraction from Louisiana Legislative Auditor reports. Rank uses actual current governmental-fund expenditures, not budget appropriations, revenue, government-wide accrual expense, capital outlay or debt service. Fiscal year ends differ. Municipal police lines exclude shared costs that are not allocated; court funds may include shared/civil functions. Do not sum rows: on-behalf salaries, intergovernmental payments, and differing scopes can cause double counting. Agency-head payments include benefits, reimbursements and other reported pay, not take-home salary. Blank head values mean no comparable figure identified, not zero.
 
 | Rank | Agency / reported function | FY end | Current expenditures | Reported head total | Source |

@@ -19,6 +19,7 @@ Original extraction from Louisiana Legislative Auditor reports. Rank uses actual
 | 13 | DeQuincy Police Department | 2025-09-30 | $1,622,052 | — | [Audit p. 64](https://app.lla.state.la.us/PublicReports.nsf/0/E551E1E9B6E59A4086258DDA0052BABB/$FILE/0000A459.pdf#page=64) |
 | 14 | Sulphur Ward 4 Marshal | 2025-06-30 | $889,222 | $178,439 | [Audit p. 15](https://app.lla.state.la.us/PublicReports.nsf/0/C113DEC7A4D46DB486258DB70059805B/$FILE/00009FBA.pdf#page=15); [head p. 41](https://app.lla.state.la.us/PublicReports.nsf/0/C113DEC7A4D46DB486258DB70059805B/$FILE/00009FBA.pdf#page=41) |
 | 15 | Sulphur City Court | 2025-06-30 | $628,978 | $71,576 | [Audit p. 14](https://app.lla.state.la.us/PublicReports.nsf/0/BFCB0EB9808AB5CC86258DB10080B5F4/$FILE/00009E76.pdf#page=14); [head p. 46](https://app.lla.state.la.us/PublicReports.nsf/0/BFCB0EB9808AB5CC86258DB10080B5F4/$FILE/00009E76.pdf#page=46) |
+| 16 | Combined Anti-Drug Team | 2025-06-30 | $379,876 | $167,413 | [Audit p. 12](https://app.lla.state.la.us/PublicReports.nsf/0/A1D4EDFE11A5E7F286258DAA00623ACA/$FILE/00009D87.pdf#page=12); [head p. 26](https://app.lla.state.la.us/PublicReports.nsf/0/A1D4EDFE11A5E7F286258DAA00623ACA/$FILE/00009D87.pdf#page=26) |
 | — | Iowa public safety (proxy, not ranked) | 2025-06-30 | $2,463,271 | — | [Audit p. 21](https://app.lla.state.la.us/PublicReports.nsf/0/938ED07DE25381E786258D85006E38FB/$FILE/00009905.pdf#page=21) |
 | — | Parish public safety communications (911; adjacent) | 2025-12-31 | $3,919,725 | — | [Audit p. 316](https://app.lla.state.la.us/PublicReports.nsf/0/C425B20B21CBE62586258E360044E61D/$FILE/0000B01E.pdf#page=316) |
 | — | Calcasieu Coroner (adjacent) | 2025-12-31 | $1,776,851 | — | [Audit p. 316](https://app.lla.state.la.us/PublicReports.nsf/0/C425B20B21CBE62586258E360044E61D/$FILE/0000B01E.pdf#page=316) |
@@ -46,6 +47,7 @@ Original extraction from Louisiana Legislative Auditor reports. Rank uses actual
 - **DeQuincy Police Department**: Police function excludes fire and shared capital.
 - **Sulphur Ward 4 Marshal**: Head total calculated; includes $98,066 garnishment/seizure commissions, not salary.
 - **Sulphur City Court**: Head total calculated from disclosed payments; may omit compensation paid elsewhere.
+- **Combined Anti-Drug Team**: $536,419 total less $156,543 capital; member-provided regular personnel costs and equipment excluded (p. 21). Director Rebecca Veillon's $122,568 salary and $167,413 total are reported as CPSO payments, not additional CAT payments (p. 26). Unassigned fund balance $5,264,469; forfeitures recognized as revenue $188,032; Act 87 cash schedule shows $129,982 in forfeiture receipts from the DA, a different accounting measure (pp. 12, 27). No findings reported (p. 31).
 - **Iowa public safety (proxy, not ranked)**: General fund public safety, not separately identified police; fire has separate fund.
 - **Parish public safety communications (911; adjacent)**: Includes fire/EMS communications; excluded from primary ranking.
 - **Calcasieu Coroner (adjacent)**: Medical and forensic services, not exclusively criminal justice.
